@@ -1,11 +1,8 @@
 {
-	"version": "1.0.2",
+	"version": "1.1.0",
 	"id": "KevinRudd.SandboxHantu",
 	"name": "Sandbox Hantu Port",
 	"description": "Converts Hantu Port into a sandbox map",
-	"scripts": [
-        "script/CopyHantu.ts"
-    ],
 	"peacockPlugins": ["SandboxHantu.plugin.js"],
 	"updateCheck": "https://raw.githubusercontent.com/Kevin-Rudd/Sandbox-Hantu-Port/master/updates.json",
 	"authors": [
@@ -20,15 +17,6 @@
 	],
 	"options": [
         {
-            "name": "Playing on official servers",
-            "tooltip": "ONLY GOOD FOR DICKING AROUND IN. Replaces online version of Pen And The Sword with a BASIC sandbox version. Objectives are not good as it's still using online version. There's also no planning screen.",
-            "type": "checkbox",
-			"contentFolders": ["Online"],
-            "enabledByDefault": false,
-            "thumbs": [
-                "ConsoleCmd OnlineResources_Disable 1"
-            ]
-        },{
 			"name": "AOM Content",
 			"type": "conditional",
 			"condition": "\"KevinRudd.AccentOverhaul\" not in config.loadOrder",
@@ -54,47 +42,47 @@
 "packagedefinition": [
 	{
 		"type": "entity",
-		"partition": "season2",
+		"partition": "salty",
 		"path": "[assembly:/_pro/scenes/missions/salty/mission_seagull/scenario_seagull_sandbox.brick].entitytype"
 	  },
 	  {
 		"type": "entity",
-		"partition": "season2",
+		"partition": "salty",
 		"path": "[assembly:/_pro/scenes/missions/salty/mission_seagull/scene_seagull_sandbox.entity].entitytemplate"
 	  },
 	  {
 		"type": "entity",
-		"partition": "season2",
+		"partition": "salty",
 		"path": "[assembly:/_pro/scenes/missions/salty/mission_seagull/mission_seagull_sandbox.brick].entitytype"
 	  },
 	{
 		"type": "entity",
-		"partition": "season2",
+		"partition": "salty",
 		"path": "[assembly:/_pro/scenes/missions/salty/mission_seagull/rain.brick].entitytype"
 	  },
 	  {
 		"type": "entity",
-		"partition": "season2",
+		"partition": "salty",
 		"path": "[assembly:/_pro/scenes/missions/salty/mission_seagull/night.brick].entitytype"
 	  },
 	  {
 		"type": "entity",
-		"partition": "season2",
+		"partition": "salty",
 		"path": "[assembly:/_pro/scenes/missions/salty/mission_seagull/mission_hot_hantu.brick].entitytype"
 	  },
 	  {
 		"type": "entity",
-		"partition": "season2",
+		"partition": "salty",
 		"path": "[assembly:/_pro/scenes/missions/salty/mission_seagull/mission_mild_hantu.brick].entitytype"
 	  },
 	  {
 		"type": "entity",
-		"partition": "season2",
+		"partition": "salty",
 		"path": "[assembly:/_pro/scenes/missions/salty/mission_seagull/contracts_mode.brick].entitytype"
 	  },
 	  {
 		"type": "entity",
-		"partition": "season2",
+		"partition": "salty",
 		"path": "[assembly:/_pro/scenes/missions/salty/mission_seagull/difficulty_hard_hantu.brick].entitytype"
 	  }
   ],
@@ -108,6 +96,9 @@
 		"runtimeID": "00E3684D0A62C96E",
 		"comment": "Pilot Shirt MATT",
 		"portFromChunk1": true
+	},{
+		"runtimeID": "002BDD01EF9FA186,00B0574C76BBCED5,005D06D10D8B4CDE",
+		"comment": "door_garage_basement_b.mi + Berlin concrete column"
 	},{
 		"runtimeID": "005A8EE337CA2012",
 		"comment": "helper_bellflower_objectiveicon",

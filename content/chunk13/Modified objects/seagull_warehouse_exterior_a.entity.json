@@ -5,7 +5,7 @@
 	"entities": {
 		"e9e087ccad9e73f7": {
 			"parent": "cf355ecd0cb024a2",
-			"name": "seagull_warehouse_window_frame_a_02",
+			"name": "seagull_warehouse_window_frame_a_open_02",
 			"factory": "[assembly:/_pro/environment/templates/levels/seagull/seagull_warehouse_a.template?/seagull_warehouse_window_frame_a_open.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/environment/templates/levels/seagull/seagull_warehouse_a.template?/seagull_warehouse_window_frame_a_open.entitytemplate].pc_entityblueprint",
 			"properties": {
@@ -368,9 +368,9 @@
 		},
 		"c284016382dbbfd7": {
 			"parent": "cf355ecd0cb024a2",
-			"name": "seagull_warehouse_window_frame_a_06",
-			"factory": "00DB0A779CD520C2",
-			"blueprint": "00F65698030FC95F",
+			"name": "seagull_warehouse_window_frame_a_open_06",
+			"factory": "[assembly:/_pro/environment/templates/levels/seagull/seagull_warehouse_a.template?/seagull_warehouse_window_frame_a_open.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/levels/seagull/seagull_warehouse_a.template?/seagull_warehouse_window_frame_a_open.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_mTransform": {
 					"type": "SMatrix43",
