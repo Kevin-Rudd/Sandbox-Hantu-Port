@@ -1,5 +1,5 @@
 {
-    "version": "1.0.2",
-    "changelog": "- Fixes crash caused by latest game hotfix\n- Adds exit cutscene for 47's car\n- 47's car is now wet in rain ToD",
-    "url": "https://github.com/Kevin-Rudd/Sandbox-Hantu-Port/releases/download/1.0.2/Sandbox.Hantu.Port.1.0.2.zip"
+    "version": "1.1.0",
+    "changelog": "- Agility: Top of pipes now more visible, Ladder now present inside warehouse, scaffolding now provides alternate way onto ship, new ledge and open window on car park side of warehouse.\n- Pilot disguise is back to NOT trespassing on ship\n- Dockworkers outside fence now provide alternate way inside\n- Adds functional roller door to back of warehouse\n- Regenerates pathfinding to prevent NPCs hearing through walls (NPCs can hear through new garage door tho)\n- Includes Boxreflection for night ToD\n- Entrance road should now have footstep noise\n- Mod no longer uses script or works out of shared chunk for Freelancer Variations 2.0\n- Updates Peacock Plugin to not give warning message",
+    "url": "https://github.com/Kevin-Rudd/Sandbox-Hantu-Port/releases/download/1.1.0/Sandbox.Hantu.Port.1.1.0.zip"
 }
