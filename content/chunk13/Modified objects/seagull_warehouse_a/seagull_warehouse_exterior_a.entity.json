@@ -197,38 +197,6 @@
 				}
 			}
 		},
-		"52a8433e78a4156b": {
-			"parent": "6db43fb1ec378364",
-			"name": "garage_door_open_b_02",
-			"factory": "00BFC9B5F478713D",
-			"blueprint": "[assembly:/templates/geometrytemplatestaticcoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
-						"position": {
-							"x": -28.33456039428711,
-							"y": 31.12569999694824,
-							"z": -0.01007699966430664
-						}
-					}
-				},
-				"m_PrimitiveScale": {
-					"type": "SVector3",
-					"value": {
-						"x": 1.6904799938201904,
-						"y": 1,
-						"z": 1.3397599458694458
-					}
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "6db43fb1ec378364",
-					"postInit": true
-				}
-			}
-		},
 		"718d39db4318d0ef": {
 			"parent": "cf355ecd0cb024a2",
 			"name": "seagull_warehouse_window_frame_a_05",
@@ -644,37 +612,6 @@
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
 					"value": "cf355ecd0cb024a2"
-				}
-			}
-		},
-		"c47964daca80b577": {
-			"parent": "6db43fb1ec378364",
-			"name": "garage_door_open_b_01",
-			"factory": "00BFC9B5F478713D",
-			"blueprint": "[assembly:/templates/geometrytemplatestaticcoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
-						"position": {
-							"x": -12.33456039428711,
-							"y": 31.12569999694824,
-							"z": -0.01007699966430664
-						}
-					}
-				},
-				"m_PrimitiveScale": {
-					"type": "SVector3",
-					"value": {
-						"x": 1.6904799938201904,
-						"y": 1,
-						"z": 1.3397599458694458
-					}
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "6db43fb1ec378364"
 				}
 			}
 		},
@@ -6967,6 +6904,37 @@
 					"value": { "x": 0.6236770153045654, "y": 0 }
 				},
 				"m_nMaxLOD": { "type": "uint8", "value": 4 },
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "6db43fb1ec378364"
+				}
+			}
+		},
+		"cafe100112abc3e7": {
+			"parent": "6db43fb1ec378364",
+			"name": "garage_door_open_b_01",
+			"factory": "[assembly:/_pro/environment/geometry/levels/miami/expo_exterior_a.wl2?/garage_door_closed_a.prim].pc_entitytype",
+			"blueprint": "[assembly:/templates/geometrytemplatestaticcoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": { "x": -0.0, "y": 0.0, "z": -0.0 },
+						"position": {
+							"x": -12.33456039428711,
+							"y": 31.12569999694824,
+							"z": -0.01007699966430664
+						}
+					}
+				},
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": {
+						"x": 1.6904799938201904,
+						"y": 1.0,
+						"z": 1.3397599458694458
+					}
+				},
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
 					"value": "6db43fb1ec378364"
