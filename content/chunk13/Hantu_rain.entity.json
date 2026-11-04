@@ -1431,6 +1431,10 @@
 				{
 					"ref": "abcdf7a05e9faf28",
 					"externalScene": "[assembly:/_pro/scenes/missions/salty/mission_seagull/scenario_seagull_sandbox.brick].pc_entitytype"
+				},
+				{
+					"ref": "cafe7f332c9a745f",
+					"externalScene": "[assembly:/_pro/scenes/missions/salty/mission_seagull/scenario_seagull_sandbox.brick].pc_entitytype"
 				}
 			],
 			"properties": {

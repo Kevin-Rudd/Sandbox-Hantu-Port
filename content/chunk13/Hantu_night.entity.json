@@ -675,30 +675,18 @@
 				}
 			}
 		},
-		"abcd1a7449d2e9f9": {
-			"parent": "fffffffffffffffe",
-			"name": "Trigger stuff upon game start",
-			"factory": "[modules:/zgameeventlistenerentity.class].pc_entitytype",
-			"blueprint": "[modules:/zgameeventlistenerentity.class].pc_entityblueprint",
+		"cafe1c2281bbd471": {
+			"parent": "abcd807bc63f342b",
+			"name": "BoxReflectionCache",
+			"factory": "[modules:/zboxreflectioncacheentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxreflectioncacheentity.class].pc_entityblueprint",
 			"properties": {
-				"m_eEvent": {
-					"type": "EGameEventType",
-					"value": "GET_GameplayStart"
-				}
-			},
-			"events": {
-				"EventOccurred": { "GetIndex": ["abcd5f1d53b88630"] }
-			}
-		},
-		"abcd5f1d53b88630": {
-			"parent": "abcd1a7449d2e9f9",
-			"name": "zmultiparentspatialentity",
-			"factory": "[modules:/zmultiparentspatialentity.class].pc_entitytype",
-			"blueprint": "[modules:/zmultiparentspatialentity.class].pc_entityblueprint",
-			"properties": {
-				"m_aParents": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": ["abcdff43a666847a"]
+				"m_pBoxReflectionCache": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"resource": "[assembly:/runtimeresources/boxreflections/_pro/scenes/missions/salty/mission_seagull/scenario_seagull_sandbox_night.boxc].pc_boxc",
+						"flag": "5F"
+					}
 				}
 			}
 		}

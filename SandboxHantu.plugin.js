@@ -152,13 +152,8 @@ var NighttimeLocationData = {
 		Rarity: null
 	}
 
-module.exports = function SandboxHantuPlugin(controller) {
-    if (!controller.smf.modIsInstalled("KevinRudd.SandboxHantu")) {
-        log(LogLevel.ERROR, "[Sandbox Hantu] Mod currently not deployed, please deploy it in SMF")
-        return
-    }
-
-
+ module.exports = function SandboxHantuPlugin(controller) {
+	
     controller.hooks.getContractManifest.tap("SandboxHantu", (id) => {        
         if (id === "00e57709-e049-44c9-a2c3-7655e19884fb") {
             return {
