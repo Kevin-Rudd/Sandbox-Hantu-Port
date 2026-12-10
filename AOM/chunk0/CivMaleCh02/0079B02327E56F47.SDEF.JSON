@@ -1617,7 +1617,7 @@
             "_Slot_Hint": "Sentry_FrskWpnAck"
         },
         {
-            "DLGE": "[assembly:/localization/hitman6/conversations/wet/rat/43000_story/dr43182_infiicookgreet.sweetdialog?/dr43182_infiicookgreet_rat_dumplingcooka_mch02_001.sweetdialogitem].pc_dialogevent",
+            "DLGE": "[assembly:/localization/hitman6/conversations/ai/civmalech01/Sentry_47LoiterAck_civmalech02.sweetdialog].pc_dialogevent",
             "_Slot_Hint": "Sentry_47LoiterAck"
         },
         {

@@ -335,5 +335,66 @@
     "ImageTransparent": "",
     "IsHitmanSuit": false,
     "TokenID": ""
-}
+},"49915648-cbac-45c4-aab4-342e486fd6d0": {
+		"ID_": "49915648-cbac-45c4-aab4-342e486fd6d0",
+		"Name": "map_areadiscovered_llama_armory",
+		"PersistentBoolId": "AD_HANTU_ARMOURY"
+	},"49915648-cbac-45c4-aab4-342e486fd6d5": {
+		"ID_": "49915648-cbac-45c4-aab4-342e486fd6d5",
+		"Name": "map_areadiscovered_gecko_f0_kitchen",
+		"PersistentBoolId": "AD_HANTU_KITCHEN"
+	},"49915648-cbac-45c4-aab4-342e486fd6d2": {
+		"ID_": "49915648-cbac-45c4-aab4-342e486fd6d2",
+		"Name": "map_areadiscovered_yacht_bridge",
+		"PersistentBoolId": "AD_HANTU_BRIDGE"
+	},"49915648-cbac-45c4-aab4-342e486fd6d3": {
+		"ID_": "49915648-cbac-45c4-aab4-342e486fd6d3",
+		"Name": "setpieces_fox_prompt_description_crane",
+		"PersistentBoolId": "AD_HANTU_CRANE"
+	},"49915648-cbac-45c4-aab4-342e486fd6d4": {
+		"ID_": "49915648-cbac-45c4-aab4-342e486fd6d4",
+		"Name": "map_areadiscovered_gecko_f3_helipad",
+		"PersistentBoolId": "AD_HANTU_HELIPAD"
+	},"49915648-cbac-45c4-aab4-342e486fd6d1": {
+		"ID_": "49915648-cbac-45c4-aab4-342e486fd6d1",
+		"Name": "map_areadiscovered_tiger_staffroom",
+		"PersistentBoolId": "AD_HANTU_STAFFROOM"
+	},"49915648-cbac-45c4-aab4-342e486fd6d7": {
+		"ID_": "49915648-cbac-45c4-aab4-342e486fd6d7",
+		"Name": "map_areadiscovered_stingray_medicalroom",
+		"PersistentBoolId": "AD_HANTU_MEDICAL"
+	},"49915648-cbac-45c4-aab4-342e486fd6d6": {
+		"ID_": "49915648-cbac-45c4-aab4-342e486fd6d6",
+		"Name": "map_areadiscovered_gecko_b2_maintenance",
+		"PersistentBoolId": "AD_HANTU_MAINTENANCE"
+	},"49915648-cbac-45c4-aab4-342e486fd6d8": {
+		"ID_": "49915648-cbac-45c4-aab4-342e486fd6d8",
+		"Name": "map_areadiscovered_snowcrane_directorsoffice",
+		"PersistentBoolId": "AD_HANTU_OFFICE"
+    },"49915648-cbac-45c4-aab4-342e486fd6d9": {
+		"ID_": "49915648-cbac-45c4-aab4-342e486fd6d9",
+		"Name": "map_areadiscovered_llama_parkinglot",
+		"PersistentBoolId": "AD_HANTU_PARKING"
+    },"49915648-cbac-45c4-aab4-342e486fd6e0": {
+		"ID_": "49915648-cbac-45c4-aab4-342e486fd6e0",
+		"Name": "map_areadiscovered_tiger_pier",
+		"PersistentBoolId": "AD_HANTU_PIER"
+	},"49915648-cbac-45c4-aab4-342e486fd6e1": {
+		"ID_": "49915648-cbac-45c4-aab4-342e486fd6e1",
+		"Name": "map_areadiscovered_spider_rooftop",
+		"PersistentBoolId": "AD_HANTU_ROOFTOP"
+	},
+        "49915648-cbac-45c4-aab4-342e486fd6e2": {
+		"ID_": "49915648-cbac-45c4-aab4-342e486fd6e2",
+		"Name": "map_areadiscovered_gecko_f3_security_room",
+		"PersistentBoolId": "AD_HANTU_SECURITY"
+	},"49915648-cbac-45c4-aab4-342e486fd6e3": {
+		"ID_": "49915648-cbac-45c4-aab4-342e486fd6e3",
+		"Name": "map_areadiscovered_stingray_toilet",
+		"PersistentBoolId": "AD_HANTU_TOILET"
+	},"49915648-cbac-45c4-aab4-342e486fd6e4": {
+		"ID_": "49915648-cbac-45c4-aab4-342e486fd6e4",
+		"Name": "map_areadiscovered_hippo_warehouse",
+		"PersistentBoolId": "AD_HANTU_WAREHOUSE"
+	}
 }
