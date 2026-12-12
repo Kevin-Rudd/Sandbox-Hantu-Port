@@ -9,12 +9,12 @@
             "WorldTransform": "-0.719752, 0.694231, 0, -0.694231, -0.719752, 0, 0, 0, 1, 145.9, 35.238, -13"
         },{
             "id": "e690549c-d035-46fe-b175-2b73e1c048d2",
-            "isDefaultSpawn": true,
+            "isDefaultSpawn": false,
             "isPreferredSpawn": false,
             "WorldTransform": "-0.719752, 0.694231, 0, -0.694231, -0.719752, 0, 0, 0, 1, 145.9, 35.238, -13"
         },{
             "id": "e690549c-d035-46fe-b175-2b73e1c048d1",
-            "isDefaultSpawn": true,
+            "isDefaultSpawn": false,
             "isPreferredSpawn": false,
             "WorldTransform": "-0.719752, 0.694231, 0, -0.694231, -0.719752, 0, 0, 0, 1, 145.9, 35.238, -13"
         }
@@ -41,12 +41,12 @@
         "WorldTransform": "-1, 0, 0, 0, -1, 0, 0, 0, 1, 69.75161, 27.541344, -7.811443",
         "AllowOutfits": false,
         "AllowLargerItems": false,
-        "UnlockedByDefault": true
+        "UnlockedByDefault": false
     },{
         "id": "384c9fcb-6f7f-41b9-9029-cc6b3f583353",
         "WorldTransform": "-1, 0, 0, 0, -1, 0, 0, 0, 1, 69.75161, 27.541344, -7.811443",
         "AllowOutfits": true,
         "AllowLargerItems": true,
-        "UnlockedByDefault": true
+        "UnlockedByDefault": false
     }]
 }

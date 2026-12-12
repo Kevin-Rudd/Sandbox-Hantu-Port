@@ -683,7 +683,8 @@
             "UI_LOCATION_HANTU_CITY": "Hantu Port",
             "UI_LOCATION_HANTU_TITLE": "The Pen and the Sword",
 			"UI_CHALLENGES_HANTU_AREA_DISCOVERED_NAME": "Discover Singapore",
-			"UI_CHALLENGES_HANTU_AREA_DISCOVERED_DESC": "Reveal all undiscovered areas at Hantu Port."
+			"UI_CHALLENGES_HANTU_AREA_DISCOVERED_DESC": "Reveal all undiscovered areas at Hantu Port.",
+			"UI_CHALLENGES_HANTU_MASTER_OF_DISGUISE_DESC": "<li>Find and equip all disguises in Hantu Port.</li>"
 	},
 	"french": {
 		"ui_salty_cargo_name": "Le Cargo",
@@ -707,7 +708,8 @@
             "UI_LOCATION_HANTU_CITY": "Hantu Port",
             "UI_LOCATION_HANTU_TITLE": "La plume et l'épée",
 			"UI_CHALLENGES_HANTU_AREA_DISCOVERED_NAME": "Discover Singapore",
-			"UI_CHALLENGES_HANTU_AREA_DISCOVERED_DESC": "Reveal all undiscovered areas at Hantu Port."
+			"UI_CHALLENGES_HANTU_AREA_DISCOVERED_DESC": "Reveal all undiscovered areas at Hantu Port.",
+			"UI_CHALLENGES_HANTU_MASTER_OF_DISGUISE_DESC": "<li>Find and equip all disguises in Hantu Port.</li>"
 	},
 	"italian": {"ui_salty_cargo_name": "Nave da carico",
 	"ui_salty_cargo_desc": "Sei riuscito a imbarcarti di nascosto a bordo della nave da carico Khandanyang",
@@ -730,7 +732,8 @@
             "UI_LOCATION_HANTU_CITY": "Hantu Port",
             "UI_LOCATION_HANTU_TITLE": "La penna e la spada",
 			"UI_CHALLENGES_HANTU_AREA_DISCOVERED_NAME": "Discover Singapore",
-			"UI_CHALLENGES_HANTU_AREA_DISCOVERED_DESC": "Reveal all undiscovered areas at Hantu Port."
+			"UI_CHALLENGES_HANTU_AREA_DISCOVERED_DESC": "Reveal all undiscovered areas at Hantu Port.",
+			"UI_CHALLENGES_HANTU_MASTER_OF_DISGUISE_DESC": "<li>Find and equip all disguises in Hantu Port.</li>"
 },
 	"german": {"ui_salty_cargo_name": "Frachtschiff",
 	"ui_salty_cargo_desc": "Es ist Ihnen gelungen, sich an Bord des Frachtschiffs Khandanyang zu schmuggeln",
@@ -753,7 +756,8 @@
             "UI_LOCATION_HANTU_CITY": "Hantu Port",
             "UI_LOCATION_HANTU_TITLE": "Die Feder und das Schwert",
 			"UI_CHALLENGES_HANTU_AREA_DISCOVERED_NAME": "Discover Singapore",
-			"UI_CHALLENGES_HANTU_AREA_DISCOVERED_DESC": "Reveal all undiscovered areas at Hantu Port."
+			"UI_CHALLENGES_HANTU_AREA_DISCOVERED_DESC": "Reveal all undiscovered areas at Hantu Port.",
+			"UI_CHALLENGES_HANTU_MASTER_OF_DISGUISE_DESC": "<li>Find and equip all disguises in Hantu Port.</li>"
 },
 	"spanish": {"ui_salty_cargo_name": "Barco de carga",
 	"ui_salty_cargo_desc": "Te las has arreglado para pasar de contrabando a bordo del carguero de Khandanyang.",
@@ -776,7 +780,8 @@
             "UI_LOCATION_HANTU_CITY": "Hantu Port",
             "UI_LOCATION_HANTU_TITLE": "La pluma y la espada",
 			"UI_CHALLENGES_HANTU_AREA_DISCOVERED_NAME": "Discover Singapore",
-			"UI_CHALLENGES_HANTU_AREA_DISCOVERED_DESC": "Reveal all undiscovered areas at Hantu Port."
+			"UI_CHALLENGES_HANTU_AREA_DISCOVERED_DESC": "Reveal all undiscovered areas at Hantu Port.",
+			"UI_CHALLENGES_HANTU_MASTER_OF_DISGUISE_DESC": "<li>Find and equip all disguises in Hantu Port.</li>"
 },
 	"russian": {"ui_salty_cargo_name": "Грузовое судно",
 	"ui_salty_cargo_desc": "Вам удалось пробраться на борт грузового корабля Кханданьянг.",
@@ -799,7 +804,8 @@
             "UI_LOCATION_HANTU_CITY": "Hantu Port",
             "UI_LOCATION_HANTU_TITLE": "Перо и меч",
 			"UI_CHALLENGES_HANTU_AREA_DISCOVERED_NAME": "Discover Singapore",
-			"UI_CHALLENGES_HANTU_AREA_DISCOVERED_DESC": "Reveal all undiscovered areas at Hantu Port."
+			"UI_CHALLENGES_HANTU_AREA_DISCOVERED_DESC": "Reveal all undiscovered areas at Hantu Port.",
+			"UI_CHALLENGES_HANTU_MASTER_OF_DISGUISE_DESC": "<li>Find and equip all disguises in Hantu Port.</li>"
 },
 	"chineseSimplified": {"ui_salty_cargo_name": "货船",
 	"ui_salty_cargo_desc": "你成功偷渡登上了肯达尼昂货船。",
@@ -822,7 +828,8 @@
             "UI_LOCATION_HANTU_CITY": "Hantu Port",
             "UI_LOCATION_HANTU_TITLE": "笔与剑",
 			"UI_CHALLENGES_HANTU_AREA_DISCOVERED_NAME": "Discover Singapore",
-			"UI_CHALLENGES_HANTU_AREA_DISCOVERED_DESC": "Reveal all undiscovered areas at Hantu Port."
+			"UI_CHALLENGES_HANTU_AREA_DISCOVERED_DESC": "Reveal all undiscovered areas at Hantu Port.",
+			"UI_CHALLENGES_HANTU_MASTER_OF_DISGUISE_DESC": "<li>Find and equip all disguises in Hantu Port.</li>"
 },
 	"chineseTraditional": {"ui_salty_cargo_name": "貨船",
 	"ui_salty_cargo_desc": "你已經成功偷偷登上了 Khandanyang 貨船",
@@ -845,7 +852,8 @@
             "UI_LOCATION_HANTU_CITY": "Hantu Port",
             "UI_LOCATION_HANTU_TITLE": "筆與劍",
 			"UI_CHALLENGES_HANTU_AREA_DISCOVERED_NAME": "Discover Singapore",
-			"UI_CHALLENGES_HANTU_AREA_DISCOVERED_DESC": "Reveal all undiscovered areas at Hantu Port."
+			"UI_CHALLENGES_HANTU_AREA_DISCOVERED_DESC": "Reveal all undiscovered areas at Hantu Port.",
+			"UI_CHALLENGES_HANTU_MASTER_OF_DISGUISE_DESC": "<li>Find and equip all disguises in Hantu Port.</li>"
 },
 	"japanese": {"ui_salty_cargo_name": "貨物船",
 	"ui_salty_cargo_desc": "あなたはカンダニャン貨物船に密航することに成功しました",
@@ -868,7 +876,9 @@
             "UI_LOCATION_HANTU_CITY": "Hantu Port",
             "UI_LOCATION_HANTU_TITLE": "ペンと剣",
 			"UI_CHALLENGES_HANTU_AREA_DISCOVERED_NAME": "Discover Singapore",
-			"UI_CHALLENGES_HANTU_AREA_DISCOVERED_DESC": "Reveal all undiscovered areas at Hantu Port."}
+			"UI_CHALLENGES_HANTU_AREA_DISCOVERED_DESC": "Reveal all undiscovered areas at Hantu Port.",
+			"UI_CHALLENGES_HANTU_MASTER_OF_DISGUISE_DESC": "<li>Find and equip all disguises in Hantu Port.</li>"
+		}
 },
 "localisedLines": {
 	"00C021BBA3818C7A": "UI_CREWMEMBER",

@@ -899,6 +899,91 @@ const hantuChallenges = [
 		OrderIndex: 1,
 		Challenges: [
 		{
+                    "Id": "7c383e7c-07e9-4ffa-a0f2-e54d5885a19b",
+                    "Name": "UI_CHALLENGES_MIAMI_MASTER_OF_DISGUISE_NAME",
+                    "ImageName": "images/challenges/profile_challenges/generic_location_47_chameleon.jpg",
+                    "Description": "UI_CHALLENGES_TRAPPED_MASTER_OF_DISGUISE_DESC",
+                    "Rewards": {
+                        "MasteryXP": 2000
+                    },
+                    "Drops": [],
+                    "IsPlayable": true,
+                    "IsLocked": false,
+                    "HideProgression": false,
+                    "CategoryName": "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_EXPLORATION",
+                    "Icon": "challenge_category_discovery",
+				    "LocationId": "LOCATION_PARENT_HANTU",
+				    "ParentLocationId": "LOCATION_PARENT_HANTU",
+                    "Type": "location",
+                    "DifficultyLevels": [],
+                    "OrderIndex": 10000,
+                    "XpModifier": {},
+                    "RuntimeType": "Hit",
+                    "Definition": {
+                        "Constants": {
+                            "EligibleDisguises": [
+                                "8f928c7a-99dd-43db-a027-1310cf49f3ac",
+                                "bbffa24b-fa46-4f9d-a73d-71de56ff3bfd",
+                                "81fc37ca-e20b-495f-961f-d5be311a6e6a",
+                                "2096b4c1-b687-4829-8a25-7854cde529a2",
+                                "88f1516f-f81d-4a7b-a593-0674e4091d36"
+                            ]
+                        },
+                        "Context": {
+                            "DisguiseEquipped": []
+                        },
+                        "ContextListeners": {
+                            "DisguiseEquipped": {
+                                "count": "($.DisguiseEquipped).Count",
+                                "total": "($.EligibleDisguises).Count",
+                                "type": "challengecounter"
+                            }
+                        },
+                        "Scope": "profile",
+                        "States": {
+                            "Start": {
+                                "Disguise": [
+                                    {
+                                        "Condition": {
+                                            "$any": {
+                                                "?": {
+                                                    "$eq": ["$.#", "$Value"]
+                                                },
+                                                "in": "$.EligibleDisguises"
+                                            }
+                                        },
+                                        "Actions": {
+                                            "$pushunique": [
+                                                "DisguiseEquipped",
+                                                "$Value"
+                                            ]
+                                        }
+                                    },
+                                    {
+                                        "Condition": {
+                                            "$all": {
+                                                "?": {
+                                                    "$any": {
+                                                        "?": {
+                                                            "$eq": [
+                                                                "$.#",
+                                                                "$.##"
+                                                            ]
+                                                        },
+                                                        "in": "$.DisguiseEquipped"
+                                                    }
+                                                },
+                                                "in": "$.EligibleDisguises"
+                                            }
+                                        },
+                                        "Transition": "Success"
+                                    }
+                                ]
+                            }
+                        }
+                    },
+                    "Tags": ["story", "medium", "discovery"]
+                },{
 				Id: "adc0e41e-f859-4d16-9a2a-7b92a9f8c3d1",
 				Name: "UI_CHALLENGES_HANTU_AREA_DISCOVERED_NAME",
 				ImageName:
