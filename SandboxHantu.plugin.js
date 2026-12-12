@@ -1,4 +1,1244 @@
+/**
+ * @import {SavedChallengeGroup} from "@peacockproject/core/types/challenges.d.ts"
+ * @import {MasteryPackage} from "@peacockproject/core/types/mastery.d.ts"
+ * @import {Controller} from "@peacockproject/core/controller.d.ts"
+ */
 const { log, LogLevel } = require("@peacockproject/core/loggingInterop")
+const {
+	getUserData,
+	writeUserData
+} = require("@peacockproject/core/databaseHandler")
+const { defaultSuits } = require("@peacockproject/core/utils")
+
+/**
+ * @type {SavedChallengeGroup[]}
+ */
+const hantuChallenges = [
+	{
+		Name: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
+		Image: "images/challenges/categories/assassination/tile.jpg",
+		Icon: "challenge_category_assassination",
+		CategoryId: "assassination",
+		Description:
+			"UI_MENU_PAGE_CHALLENGE_CATEGORY_DESCRIPTION_SIGNATUREKILL",
+		OrderIndex: 0,
+		Challenges: [
+            
+			 {
+                    "Id": "adc0e41e-f859-4d16-9a2a-7b92a9f8c3c0",
+                    "Name": "UI_CHALLENGES_SEAGULL_RAFT_KILL_NAME",
+                    "ImageName": "images/challenges/salty/seagull_raft_kill.jpg",
+                    "Description": "UI_CHALLENGES_SEAGULL_RAFT_KILL_DESC",
+                    "Rewards": {
+                        "MasteryXP": 2000
+                    },
+                    "Drops": [],
+                    "IsPlayable": true,
+                    "IsLocked": false,
+                    "HideProgression": true,
+                    "CategoryName": "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
+                    "Icon": "challenge_category_assassination",
+                    "LocationId": "LOCATION_PARENT_HANTU",
+                    "ParentLocationId": "LOCATION_PARENT_HANTU",
+                    "Type": "contract",
+                    "DifficultyLevels": [],
+                    "OrderIndex": 10000,
+                    "XpModifier": {},
+                    "RuntimeType": "Hit",
+                    "Definition": {
+                        "Constants": {
+                            "LifeRaftIDs": [
+                                "3d8c0d23-4203-445f-96ee-b6be23ad5e92",
+                                "22a8f5ee-ef76-461f-bb42-2b83af54c921",
+                                "00721b7b-d7e2-49e3-a169-350f2a95a707",
+                                "d5ec885d-9436-474c-a5cc-a012c9678724",
+                                "26869ece-112b-4d0f-98c4-343bd63ae5b0",
+                                "12587caa-4a53-4914-a358-6c2e0f8e2ad1"
+                            ],
+                            "MainTargetIDs": [
+                                "22283ca4-89cf-4235-be1d-4f76cd1bd321",
+                                "0a4e517a-e1e1-41d7-af91-751bc663df35",
+                                "55334e2d-45c6-41b3-920e-aeb5c5111b37"
+                            ]
+                        },
+                        "Scope": "session",
+                        "States": {
+                            "Start": {
+                                "Kill": {
+                                    "Condition": {
+                                        "$and": [
+                                            {
+                                                "$any": {
+                                                    "?": {
+                                                        "$eq": [
+                                                            "$.#",
+                                                            "$Value.RepositoryId"
+                                                        ]
+                                                    },
+                                                    "in": "$.MainTargetIDs"
+                                                }
+                                            },
+                                            {
+                                                "$any": {
+                                                    "?": {
+                                                        "$eq": [
+                                                            "$.#",
+                                                            "$Value.SetPieceId"
+                                                        ]
+                                                    },
+                                                    "in": "$.LifeRaftIDs"
+                                                }
+                                            }
+                                        ]
+                                    },
+                                    "Transition": "Is_DoubleKill"
+                                }
+                            },
+                            "Is_DoubleKill": {
+                                "$timer": {
+                                    "Condition": {
+                                        "$after": 0.2
+                                    },
+                                    "Transition": "Start"
+                                },
+                                "Kill": {
+                                    "Condition": {
+                                        "$and": [
+                                            {
+                                                "$any": {
+                                                    "?": {
+                                                        "$eq": [
+                                                            "$.#",
+                                                            "$Value.RepositoryId"
+                                                        ]
+                                                    },
+                                                    "in": "$.MainTargetIDs"
+                                                }
+                                            },
+                                            {
+                                                "$any": {
+                                                    "?": {
+                                                        "$eq": [
+                                                            "$.#",
+                                                            "$Value.SetPieceId"
+                                                        ]
+                                                    },
+                                                    "in": "$.LifeRaftIDs"
+                                                }
+                                            }
+                                        ]
+                                    },
+                                    "Transition": "Success"
+                                }
+                            }
+                        }
+                    },
+                    "Tags": ["story", "assassination"],
+                    "InclusionData": {
+                        "ContractIds": ["00e57709-e049-44c9-a2c3-7655e19884fb"]
+                    }
+                },
+                {
+                    "Id": "adc0e41e-f859-4d16-9a2a-7b92a9f8c3c1",
+                    "Name": "UI_CHALLENGES_SEAGULL_ALL_HEADSHOTS_NAME",
+                    "ImageName": "images/challenges/salty/seagull_all_headshots.jpg",
+                    "Description": "UI_CHALLENGES_SEAGULL_ALL_HEADSHOTS_DESC",
+                    "Rewards": {
+                        "MasteryXP": 1000
+                    },
+                    "Drops": [],
+                    "IsPlayable": true,
+                    "IsLocked": false,
+                    "HideProgression": true,
+                    "CategoryName": "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
+                    "Icon": "challenge_category_assassination",
+                    "LocationId": "LOCATION_PARENT_HANTU",
+                    "ParentLocationId": "LOCATION_PARENT_HANTU",
+                    "Type": "contract",
+                    "DifficultyLevels": [],
+                    "OrderIndex": 10000,
+                    "XpModifier": {},
+                    "RuntimeType": "Hit",
+                    "Definition": {
+                        "Constants": {
+                            "Goal": 3
+                        },
+                        "Context": {
+                            "Count": 0
+                        },
+                        "ContextListeners": {
+                            "Count": {
+                                "type": "challengecounter",
+                                "count": "$.Count",
+                                "total": "$.Goal"
+                            }
+                        },
+                        "Scope": "session",
+                        "States": {
+                            "Start": {
+                                "BodyguardEscaped": {
+                                    "Transition": "Failure"
+                                },
+                                "Kill": [
+                                    {
+                                        "Actions": {
+                                            "$inc": "Count"
+                                        },
+                                        "Condition": {
+                                            "$and": [
+                                                {
+                                                    "$eq": [
+                                                        "$Value.IsTarget",
+                                                        true
+                                                    ]
+                                                },
+                                                {
+                                                    "$eq": [
+                                                        "$Value.IsHeadshot",
+                                                        true
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    },
+                                    {
+                                        "Condition": {
+                                            "$eq": ["$.Count", "$.Goal"]
+                                        },
+                                        "Transition": "Success"
+                                    },
+                                    {
+                                        "Condition": {
+                                            "$and": [
+                                                {
+                                                    "$eq": [
+                                                        "$Value.IsTarget",
+                                                        true
+                                                    ]
+                                                },
+                                                {
+                                                    "$eq": [
+                                                        "$Value.IsHeadshot",
+                                                        false
+                                                    ]
+                                                }
+                                            ]
+                                        },
+                                        "Transition": "Failure"
+                                    }
+                                ]
+                            }
+                        }
+                    },
+                    "Tags": ["story", "assassination"],
+                    "InclusionData": {
+                        "ContractIds": ["00e57709-e049-44c9-a2c3-7655e19884fb"]
+                    }
+                },
+                {
+                    "Id": "adc0e41e-f859-4d16-9a2a-7b92a9f8c3c2",
+                    "Name": "UI_CHALLENGES_SEAGULL_HEAVY_BURDEN_NAME",
+                    "ImageName": "images/challenges/salty/seagull_heavy_burden.jpg",
+                    "Description": "UI_CHALLENGES_SEAGULL_HEAVY_BURDEN_DESC",
+                    "Rewards": {
+                        "MasteryXP": 2000
+                    },
+                    "Drops": [],
+                    "IsPlayable": true,
+                    "IsLocked": false,
+                    "HideProgression": true,
+                    "CategoryName": "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
+                    "Icon": "challenge_category_assassination",
+                    "LocationId": "LOCATION_PARENT_HANTU",
+                    "ParentLocationId": "LOCATION_PARENT_HANTU",
+                    "Type": "contract",
+                    "DifficultyLevels": [],
+                    "OrderIndex": 10000,
+                    "XpModifier": {},
+                    "RuntimeType": "Hit",
+                    "Definition": {
+                        "Scope": "session",
+                        "Constants": {
+                            "MainTargetIDs": [
+                                "22283ca4-89cf-4235-be1d-4f76cd1bd321",
+                                "0a4e517a-e1e1-41d7-af91-751bc663df35",
+                                "55334e2d-45c6-41b3-920e-aeb5c5111b37"
+                            ]
+                        },
+                        "States": {
+                            "Start": {
+                                "Kill": {
+                                    "Condition": {
+                                        "$and": [
+                                            {
+                                                "$any": {
+                                                    "?": {
+                                                        "$eq": [
+                                                            "$.#",
+                                                            "$Value.RepositoryId"
+                                                        ]
+                                                    },
+                                                    "in": "$.MainTargetIDs"
+                                                }
+                                            },
+                                            {
+                                                "$eq": [
+                                                    "$Value.SetPieceId",
+                                                    "f8e813be-ec8f-4b5c-997e-1b73ac11efc0"
+                                                ]
+                                            }
+                                        ]
+                                    },
+                                    "Transition": "Is_DoubleKill"
+                                }
+                            },
+                            "Is_DoubleKill": {
+                                "$timer": {
+                                    "Condition": {
+                                        "$after": 0.1
+                                    },
+                                    "Transition": "Failure"
+                                },
+                                "Kill": {
+                                    "Condition": {
+                                        "$and": [
+                                            {
+                                                "$any": {
+                                                    "?": {
+                                                        "$eq": [
+                                                            "$.#",
+                                                            "$Value.RepositoryId"
+                                                        ]
+                                                    },
+                                                    "in": "$.MainTargetIDs"
+                                                }
+                                            },
+                                            {
+                                                "$eq": [
+                                                    "$Value.SetPieceId",
+                                                    "f8e813be-ec8f-4b5c-997e-1b73ac11efc0"
+                                                ]
+                                            }
+                                        ]
+                                    },
+                                    "Transition": "Is_TripleKill"
+                                }
+                            },
+                            "Is_TripleKill": {
+                                "$timer": {
+                                    "Condition": {
+                                        "$after": 0.1
+                                    },
+                                    "Transition": "Failure"
+                                },
+                                "Kill": {
+                                    "Condition": {
+                                        "$and": [
+                                            {
+                                                "$any": {
+                                                    "?": {
+                                                        "$eq": [
+                                                            "$.#",
+                                                            "$Value.RepositoryId"
+                                                        ]
+                                                    },
+                                                    "in": "$.MainTargetIDs"
+                                                }
+                                            },
+                                            {
+                                                "$eq": [
+                                                    "$Value.SetPieceId",
+                                                    "f8e813be-ec8f-4b5c-997e-1b73ac11efc0"
+                                                ]
+                                            }
+                                        ]
+                                    },
+                                    "Transition": "Success"
+                                }
+                            }
+                        }
+                    },
+                    "Tags": ["story", "assassination"],
+                    "InclusionData": {
+                        "ContractIds": ["00e57709-e049-44c9-a2c3-7655e19884fb"]
+                    }
+                },
+                {
+                    "Id": "adc0e41e-f859-4d16-9a2a-7b92a9f8c3c3",
+                    "Name": "UI_CHALLENGES_SEAGULL_GOT_A_LIGHT_NAME",
+                    "ImageName": "images/challenges/salty/seagull_got_a_light.jpg",
+                    "Description": "UI_CHALLENGES_SEAGULL_GOT_A_LIGHT_DESC",
+                    "Rewards": {
+                        "MasteryXP": 2000
+                    },
+                    "Drops": [],
+                    "IsPlayable": true,
+                    "IsLocked": false,
+                    "HideProgression": true,
+                    "CategoryName": "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
+                    "Icon": "challenge_category_assassination",
+                    "LocationId": "LOCATION_PARENT_HANTU",
+                    "ParentLocationId": "LOCATION_PARENT_HANTU",
+                    "Type": "contract",
+                    "DifficultyLevels": [],
+                    "OrderIndex": 10000,
+                    "XpModifier": {},
+                    "RuntimeType": "Hit",
+                    "Definition": {
+                        "Scope": "session",
+                        "States": {
+                            "Start": {
+                                "Kill": {
+                                    "Condition": {
+                                        "$and": [
+                                            {
+                                                "$eq": ["$Value.IsTarget", true]
+                                            },
+                                            {
+                                                "$eq": [
+                                                    "$Value.KillMethodStrict",
+                                                    "accident_explosion"
+                                                ]
+                                            }
+                                        ]
+                                    },
+                                    "Transition": "Is_DoubleKill"
+                                }
+                            },
+                            "Is_DoubleKill": {
+                                "$timer": {
+                                    "Condition": {
+                                        "$after": 0.2
+                                    },
+                                    "Transition": "Start"
+                                },
+                                "Kill": {
+                                    "Condition": {
+                                        "$and": [
+                                            {
+                                                "$eq": ["$Value.IsTarget", true]
+                                            },
+                                            {
+                                                "$eq": [
+                                                    "$Value.KillMethodStrict",
+                                                    "accident_explosion"
+                                                ]
+                                            }
+                                        ]
+                                    },
+                                    "Transition": "Is_TripleKill"
+                                }
+                            },
+                            "Is_TripleKill": {
+                                "$timer": {
+                                    "Condition": {
+                                        "$after": 0.2
+                                    },
+                                    "Transition": "Start"
+                                },
+                                "Kill": {
+                                    "Condition": {
+                                        "$and": [
+                                            {
+                                                "$eq": ["$Value.IsTarget", true]
+                                            },
+                                            {
+                                                "$eq": [
+                                                    "$Value.KillMethodStrict",
+                                                    "accident_explosion"
+                                                ]
+                                            }
+                                        ]
+                                    },
+                                    "Transition": "Success"
+                                }
+                            }
+                        }
+                    },
+                    "Tags": ["story", "assassination"],
+                    "InclusionData": {
+                        "ContractIds": ["00e57709-e049-44c9-a2c3-7655e19884fb"]
+                    }
+                },
+            
+             {
+                    "Id": "adc0e41e-f859-4d16-9a2a-7b92a9f8c3c4",
+                    "Name": "UI_CHALLENGES_SEAGULL_CAR_KILL_NAME",
+                    "ImageName": "images/challenges/salty/seagull_car_kill.jpg",
+                    "Description": "UI_CHALLENGES_SEAGULL_CAR_KILL_DESC",
+                    "Rewards": {
+                        "MasteryXP": 2000
+                    },
+                    "Drops": [],
+                    "IsPlayable": true,
+                    "IsLocked": false,
+                    "HideProgression": true,
+                    "CategoryName": "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
+                    "Icon": "challenge_category_assassination",
+                    "LocationId": "LOCATION_PARENT_HANTU",
+                    "ParentLocationId": "LOCATION_PARENT_HANTU",
+                    "Type": "contract",
+                    "DifficultyLevels": [],
+                    "OrderIndex": 10000,
+                    "XpModifier": {},
+                    "RuntimeType": "Hit",
+                    "Definition": {
+                        "Constants": {
+                            "TargetIDs": [
+                                "22283ca4-89cf-4235-be1d-4f76cd1bd321",
+                                "0a4e517a-e1e1-41d7-af91-751bc663df35",
+                                "55334e2d-45c6-41b3-920e-aeb5c5111b37"
+                            ]
+                        },
+                        "Scope": "session",
+                        "States": {
+                            "Start": {
+                                "Kill": {
+                                    "Condition": {
+                                        "$and": [
+                                            {
+                                                "$any": {
+                                                    "?": {
+                                                        "$eq": [
+                                                            "$.#",
+                                                            "$Value.RepositoryId"
+                                                        ]
+                                                    },
+                                                    "in": "$.TargetIDs"
+                                                }
+                                            },
+                                            {
+                                                "$eq": [
+                                                    "$Value.SetPieceId",
+                                                    "2fa9b901-9c26-4ba1-820e-b9f28695141b"
+                                                ]
+                                            }
+                                        ]
+                                    },
+                                    "Transition": "Success"
+                                }
+                            }
+                        }
+                    },
+                    "Tags": ["story", "assassination"],
+                    "InclusionData": {
+                        "ContractIds": ["00e57709-e049-44c9-a2c3-7655e19884fb"]
+                    }
+                },
+                {
+				Id: "adc0e41e-f859-4d16-9a2a-7b92a9f8c3c5",
+				Name: "UI_CHALLENGES_MIAMI_47_ASSASINATION_FIBER_NAME",
+				ImageName:
+					"images/challenges/profile_challenges/generic_location_47_fiberwire.jpg",
+				Description:
+					"UI_CHALLENGES_MIAMI_47_ASSASINATION_FIBER_DESC",
+				Rewards: {
+					MasteryXP: 1000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName:
+					"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
+				Icon: "challenge_category_assassination",
+				LocationId: "LOCATION_HANTU",
+				ParentLocationId: "LOCATION_PARENT_HANTU",
+				Type: "location",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Scope: "session",
+					States: {
+						Start: {
+							Kill: {
+								Condition: {
+									$and: [
+										{
+											$eq: [
+												"$Value.IsTarget",
+												true
+											]
+										},
+										{
+											$eq: [
+												"$Value.KillItemCategory",
+												"fiberwire"
+											]
+										}
+									]
+								},
+								Transition: "Success"
+							}
+						}
+					}
+				},
+				Tags: [
+					"story",
+					"easy",
+					"assassination"
+				]
+			},
+			{
+				Id: "adc0e41e-f859-4d16-9a2a-7b92a9f8c3c6",
+				Name: "UI_CHALLENGES_MIAMI_47_ASSASINATION_DROWN_NAME",
+				ImageName:
+					"images/challenges/profile_challenges/generic_location_47_drown.jpg",
+				Description:
+					"UI_CHALLENGES_MIAMI_47_ASSASINATION_DROWN_DESC",
+				Rewards: {
+					MasteryXP: 1000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName:
+					"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
+				Icon: "challenge_category_assassination",
+				LocationId: "LOCATION_HANTU",
+				ParentLocationId: "LOCATION_PARENT_HANTU",
+				Type: "location",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Scope: "session",
+					States: {
+						Start: {
+							Kill: {
+								Condition: {
+									$and: [
+										{
+											$eq: [
+												"$Value.IsTarget",
+												true
+											]
+										},
+										{
+											$eq: [
+												"$Value.KillMethodStrict",
+												"accident_drown"
+											]
+										}
+									]
+								},
+								Transition: "Success"
+							}
+						}
+					}
+				},
+				Tags: [
+					"story",
+					"easy",
+					"assassination"
+				]
+			},
+			{
+				Id: "adc0e41e-f859-4d16-9a2a-7b92a9f8c3c7",
+				Name: "UI_CHALLENGES_MIAMI_47_MASTER_ASSASSIN_NAME",
+				ImageName:
+					"images/challenges/profile_challenges/generic_location_47_versatile.jpg",
+				Description:
+					"UI_CHALLENGES_MIAMI_47_MASTER_ASSASSIN_DESC",
+				Rewards: {
+					MasteryXP: 4000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName:
+					"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
+				Icon: "challenge_category_assassination",
+				LocationId: "LOCATION_HANTU",
+				ParentLocationId: "LOCATION_PARENT_HANTU",
+				Type: "location",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Constants: {
+						RequiredChallenges: [
+							"adc0e41e-f859-4d16-9a2a-7b92a9f8c3c8",
+							"adc0e41e-f859-4d16-9a2a-7b92a9f8c3c9",
+							"adc0e41e-f859-4d16-9a2a-7b92a9f8c3d0",
+							"adc0e41e-f859-4d16-9a2a-7b92a9f8c3c6",
+							"adc0e41e-f859-4d16-9a2a-7b92a9f8c3c5"
+						]
+					},
+					Context: {
+						CompletedChallenges: []
+					},
+					ContextListeners: {
+						CompletedChallenges: {
+							comparand: "$.RequiredChallenges",
+							type: "challengetree"
+						}
+					},
+					Scope: "hit",
+					States: {
+						Start: {
+							ChallengeCompleted: [
+								{
+									$pushunique: [
+										"CompletedChallenges",
+										"$Value.ChallengeId"
+									]
+								},
+								{
+									Condition: {
+										$all: {
+											"?": {
+												$any: {
+													"?": {
+														$eq: [
+															"$.#",
+															"$.##"
+														]
+													},
+													in: "$.CompletedChallenges"
+												}
+											},
+											in: "$.RequiredChallenges"
+										}
+									},
+									Transition: "Success"
+								}
+							]
+						}
+					}
+				},
+				Tags: [
+					"story",
+					"hard",
+					"assassination"
+				]
+			},
+			{
+				Id: "adc0e41e-f859-4d16-9a2a-7b92a9f8c3c8",
+				Name: "UI_CHALLENGES_MIAMI_47_ASSASINATION_HEADSHOT_NAME",
+				ImageName:
+					"images/challenges/profile_challenges/generic_location_47_headshot.jpg",
+				Description:
+					"UI_CHALLENGES_MIAMI_47_ASSASINATION_HEADSHOT_DESC",
+				Rewards: {
+					MasteryXP: 1000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName:
+					"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
+				Icon: "challenge_category_assassination",
+				LocationId: "LOCATION_HANTU",
+				ParentLocationId: "LOCATION_PARENT_HANTU",
+				Type: "location",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Scope: "session",
+					States: {
+						Start: {
+							Kill: {
+								Condition: {
+									$and: [
+										{
+											$eq: [
+												"$Value.IsTarget",
+												true
+											]
+										},
+										{
+											$eq: [
+												"$Value.IsHeadshot",
+												true
+											]
+										}
+									]
+								},
+								Transition: "Success"
+							}
+						}
+					}
+				},
+				Tags: [
+					"story",
+					"easy",
+					"assassination"
+				]
+			},
+			{
+				Id: "adc0e41e-f859-4d16-9a2a-7b92a9f8c3c9",
+				Name: "UI_CHALLENGES_MIAMI_47_ASSASINATION_POISON_NAME",
+				ImageName:
+					"images/challenges/profile_challenges/generic_location_47_poison.jpg",
+				Description:
+					"UI_CHALLENGES_MIAMI_47_ASSASINATION_POISON_DESC",
+				Rewards: {
+					MasteryXP: 1000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName:
+					"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
+				Icon: "challenge_category_assassination",
+				LocationId: "LOCATION_HANTU",
+				ParentLocationId: "LOCATION_PARENT_HANTU",
+				Type: "location",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Scope: "session",
+					States: {
+						Start: {
+							Kill: {
+								Condition: {
+									$and: [
+										{
+											$eq: [
+												"$Value.IsTarget",
+												true
+											]
+										},
+										{
+											$eq: [
+												"$Value.KillClass",
+												"poison"
+											]
+										}
+									]
+								},
+								Transition: "Success"
+							}
+						}
+					}
+				},
+				Tags: [
+					"story",
+					"easy",
+					"assassination"
+				]
+			},
+			{
+				Id: "adc0e41e-f859-4d16-9a2a-7b92a9f8c3d0",
+				Name: "UI_CHALLENGES_MIAMI_47_ASSASINATION_ACCIDENT_NAME",
+				ImageName:
+					"images/challenges/profile_challenges/generic_location_47_accident.jpg",
+				Description:
+					"UI_CHALLENGES_MIAMI_47_ASSASINATION_ACCIDENT_DESC",
+				Rewards: {
+					MasteryXP: 1000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName:
+					"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
+				Icon: "challenge_category_assassination",
+				LocationId: "LOCATION_HANTU",
+				ParentLocationId: "LOCATION_PARENT_HANTU",
+				Type: "location",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Scope: "session",
+					States: {
+						Start: {
+							Kill: {
+								Condition: {
+									$and: [
+										{
+											$eq: [
+												"$Value.IsTarget",
+												true
+											]
+										},
+										{
+											$eq: [
+												"$Value.Accident",
+												true
+											]
+										}
+									]
+								},
+								Transition: "Success"
+							}
+						}
+					}
+				},
+				Tags: [
+					"story",
+					"easy",
+					"assassination"
+				]
+			}
+		]
+	},
+	{
+		Name: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_EXPLORATION",
+		Image: "images/challenges/categories/discovery/tile.jpg",
+		Icon: "challenge_category_discovery",
+		CategoryId: "discovery",
+		Description:
+			"UI_MENU_PAGE_CHALLENGE_CATEGORY_DESCRIPTION_EXPLORATION",
+		OrderIndex: 1,
+		Challenges: [
+		{
+				Id: "adc0e41e-f859-4d16-9a2a-7b92a9f8c3d1",
+				Name: "UI_CHALLENGES_HANTU_AREA_DISCOVERED_NAME",
+				ImageName:
+					"images/hantunight.jpg",
+				Description: "UI_CHALLENGES_HANTU_AREA_DISCOVERED_DESC",
+				Rewards: {
+					MasteryXP: 2000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName:
+					"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_EXPLORATION",
+				Icon: "challenge_category_discovery",
+				LocationId: "LOCATION_PARENT_HANTU",
+				ParentLocationId: "LOCATION_PARENT_HANTU",
+				Type: "parentlocation",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Constants: {
+						Goal: 15
+					},
+					Context: {
+						AreaIDs: []
+					},
+					ContextListeners: {
+						AreaIDs: {
+							type: "challengecounter",
+							count: "($.AreaIDs).Count",
+							total: "$.Goal",
+							text: "UI_CHALLENGES_HANTU_AREA_DISCOVERED_NAME"
+						}
+					},
+					Scope: "profile",
+					States: {
+						Start: {
+							AreaDiscovered: [
+								{
+									Actions: {
+										$pushunique: [
+											"AreaIDs",
+											"$Value.RepositoryId"
+										]
+									}
+								},
+								{
+									Condition: {
+										$eq: [
+											"($.AreaIDs).Count",
+											"$.Goal"
+										]
+									},
+									Transition: "Success"
+								}
+							]
+						}
+					}
+				},
+				Tags: [
+					"story",
+					"easy",
+					"discovery"
+				]
+			}
+		]
+	},
+	{
+		Name: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_COMMUNITY",
+		Image: "images/challenges/categories/feats/tile.jpg",
+		Icon: "challenge_category_feats",
+		CategoryId: "feats",
+		Description:
+			"UI_MENU_PAGE_CHALLENGE_CATEGORY_DESCRIPTION_COMMUNITY",
+		OrderIndex: 2,
+		Challenges: [
+			 {
+                    "Id": "adc0e41e-f859-4d16-9a2a-7b92a9f8c3d2",
+                    "Name": "UI_CHALLENGES_SEAGULL_START_CRANE_NAME",
+                    "ImageName": "images/challenges/salty/seagull_start_crane.jpg",
+                    "Description": "UI_CHALLENGES_SEAGULL_START_CRANE_DESC",
+                    "Rewards": {
+                        "MasteryXP": 1000
+                    },
+                    "Drops": [],
+                    "IsPlayable": true,
+                    "IsLocked": false,
+                    "HideProgression": true,
+                    "CategoryName": "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_COMMUNITY",
+                    "Icon": "challenge_category_feats",
+                    "LocationId": "LOCATION_PARENT_SALTY",
+                    "ParentLocationId": "LOCATION_PARENT_SALTY",
+                    "Type": "contract",
+                    "DifficultyLevels": [],
+                    "OrderIndex": 10000,
+                    "XpModifier": {},
+                    "RuntimeType": "Hit",
+                    "Definition": {
+                        "Scope": "session",
+                        "States": {
+                            "Start": {
+                                "Start_Crane_Event": {
+                                    "Transition": "Success"
+                                }
+                            }
+                        }
+                    },
+                    "Tags": ["story", "feats"],
+                    "InclusionData": {
+                        "ContractIds": ["00e57709-e049-44c9-a2c3-7655e19884fb"]
+                    }
+                },
+                {
+                    "Id": "adc0e41e-f859-4d16-9a2a-7b92a9f8c3d3",
+                    "Name": "UI_CHALLENGES_SEAGULL_SHOOT_SEAGULLS_NAME",
+                    "ImageName": "images/challenges/salty/seagull_shoot_seagulls.jpg",
+                    "Description": "UI_CHALLENGES_SEAGULL_SHOOT_SEAGULLS_DESC",
+                    "Rewards": {
+                        "MasteryXP": 1000
+                    },
+                    "Drops": [],
+                    "IsPlayable": true,
+                    "IsLocked": false,
+                    "HideProgression": true,
+                    "CategoryName": "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_COMMUNITY",
+                    "Icon": "challenge_category_feats",
+                    "LocationId": "LOCATION_PARENT_SALTY",
+                    "ParentLocationId": "LOCATION_PARENT_SALTY",
+                    "Type": "contract",
+                    "DifficultyLevels": [],
+                    "OrderIndex": 10000,
+                    "XpModifier": {},
+                    "RuntimeType": "Hit",
+                    "Definition": {
+                        "Constants": {
+                            "Goal": 5
+                        },
+                        "Context": {
+                            "Count": 0
+                        },
+                        "ContextListeners": {
+                            "Count": {
+                                "type": "challengecounter",
+                                "count": "$.Count",
+                                "total": "$.Goal"
+                            }
+                        },
+                        "Scope": "session",
+                        "States": {
+                            "Start": {
+                                "SeagullHit_Event": [
+                                    {
+                                        "Actions": {
+                                            "$inc": "Count"
+                                        }
+                                    },
+                                    {
+                                        "Condition": {
+                                            "$eq": ["$.Count", "$.Goal"]
+                                        },
+                                        "Transition": "Success"
+                                    }
+                                ]
+                            }
+                        }
+                    },
+                    "Tags": ["story", "feats"],
+                    "InclusionData": {
+                        "ContractIds": ["00e57709-e049-44c9-a2c3-7655e19884fb"]
+                    }
+                },
+                {
+                    "Id": "adc0e41e-f859-4d16-9a2a-7b92a9f8c3d4",
+                    "Name": "UI_CHALLENGES_SEAGULL_FOG_HORN_NAME",
+                    "ImageName": "images/challenges/salty/seagull_fog_horn.jpg",
+                    "Description": "UI_CHALLENGES_SEAGULL_FOG_HORN_DESC",
+                    "Rewards": {
+                        "MasteryXP": 1000
+                    },
+                    "Drops": [],
+                    "IsPlayable": true,
+                    "IsLocked": false,
+                    "HideProgression": true,
+                    "CategoryName": "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_COMMUNITY",
+                    "Icon": "challenge_category_feats",
+                    "LocationId": "LOCATION_PARENT_SALTY",
+                    "ParentLocationId": "LOCATION_PARENT_SALTY",
+                    "Type": "contract",
+                    "DifficultyLevels": [],
+                    "OrderIndex": 10000,
+                    "XpModifier": {},
+                    "RuntimeType": "Hit",
+                    "Definition": {
+                        "Scope": "session",
+                        "States": {
+                            "Start": {
+                                "Fog_Horn_Event": {
+                                    "Transition": "Success"
+                                }
+                            }
+                        }
+                    },
+                    "Tags": ["story", "feats"],
+                    "InclusionData": {
+                        "ContractIds": ["00e57709-e049-44c9-a2c3-7655e19884fb"]
+                    }
+                },
+                {
+                    "Id": "adc0e41e-f859-4d16-9a2a-7b92a9f8c3d5",
+                    "Name": "UI_CHALLENGES_SEAGULL_AGENT_SMITH_NAME",
+                    "ImageName": "images/challenges/salty/seagull_agent_smith.jpg",
+                    "Description": "UI_CHALLENGES_SEAGULL_AGENT_SMITH_DESC",
+                    "Rewards": {
+                        "MasteryXP": 1000
+                    },
+                    "Drops": [],
+                    "IsPlayable": true,
+                    "IsLocked": false,
+                    "HideProgression": true,
+                    "CategoryName": "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_COMMUNITY",
+                    "Icon": "challenge_category_feats",
+                    "LocationId": "LOCATION_PARENT_SALTY",
+                    "ParentLocationId": "LOCATION_PARENT_SALTY",
+                    "Type": "contract",
+                    "DifficultyLevels": [],
+                    "OrderIndex": 10000,
+                    "XpModifier": {},
+                    "RuntimeType": "Hit",
+                    "Definition": {
+                        "Scope": "session",
+                        "States": {
+                            "Start": {
+                                "Agent_Smith_Event": {
+                                    "Transition": "Success"
+                                }
+                            }
+                        }
+                    },
+                    "Tags": ["story", "feats"],
+                    "InclusionData": {
+                        "ContractIds": ["00e57709-e049-44c9-a2c3-7655e19884fb"]
+                    }
+                },
+                {
+                    "Id": "adc0e41e-f859-4d16-9a2a-7b92a9f8c3d6",
+                    "Name": "UI_CHALLENGES_SEAGULL_SATELLITE_DISH_NAME",
+                    "ImageName": "images/challenges/salty/seagull_satellite_dish.jpg",
+                    "Description": "UI_CHALLENGES_SEAGULL_SATELLITE_DISH_DESC",
+                    "Rewards": {
+                        "MasteryXP": 1000
+                    },
+                    "Drops": [],
+                    "IsPlayable": true,
+                    "IsLocked": false,
+                    "HideProgression": true,
+                    "CategoryName": "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_COMMUNITY",
+                    "Icon": "challenge_category_feats",
+                    "LocationId": "LOCATION_PARENT_SALTY",
+                    "ParentLocationId": "LOCATION_PARENT_SALTY",
+                    "Type": "contract",
+                    "DifficultyLevels": [],
+                    "OrderIndex": 10000,
+                    "XpModifier": {},
+                    "RuntimeType": "Hit",
+                    "Definition": {
+                        "Scope": "session",
+                        "States": {
+                            "Start": {
+                                "Satellite_Dish_Event": {
+                                    "Transition": "Success"
+                                }
+                            }
+                        }
+                    },
+                    "Tags": ["story", "feats"],
+                    "InclusionData": {
+                        "ContractIds": ["00e57709-e049-44c9-a2c3-7655e19884fb"]
+                    }
+                }
+		]
+	},
+	{
+		Name: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_PROFESSIONAL",
+		Image: "images/challenges/categories/targets/tile.jpg",
+		Icon: "challenge_category_targets",
+		CategoryId: "targets",
+		Description:
+			"UI_MENU_PAGE_CHALLENGE_CATEGORY_DESCRIPTION_PROFESSIONAL",
+		OrderIndex: 3,
+		Challenges: [
+			
+		]
+	},
+	{
+		Name: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_CLASSIC",
+		Image: "images/challenges/categories/classic/tile.jpg",
+		Icon: "profile",
+		CategoryId: "classic",
+		Description: "",
+		OrderIndex: 4,
+		Challenges: []
+	}
+]
+
+/**
+ * @type {MasteryPackage}
+ */
+const hantuMastery = {
+	LocationId: "LOCATION_PARENT_HANTU",
+	GameVersions: [
+		"h3"
+	],
+	MaxLevel: 5,
+	Drops: [
+		{
+			Id: "HANTU_MASTERY_LVL_2",
+			Level: 2
+		},
+		{
+			Id: "HANTU_MASTERY_LVL_3",
+			Level: 3
+		},
+		{
+			Id: "HANTU_MASTERY_LVL_4",
+			Level: 4
+		},
+		{
+			Id: "HANTU_MASTERY_LVL_5",
+			Level: 5
+		},
+		{
+			Id: "FIREARMS_HERO_SNIPER_RUBY_RUDE_B",
+			Level: 5
+		}
+	]
+}
+
 
 const contracts = [{
     "Data": {
@@ -22,7 +1262,7 @@ const contracts = [{
           ]
     },
     "Metadata": {
-        "Location": "LOCATION_SALTY_SEAGULL",
+        "Location": "LOCATION_HANTU",
         "Title": "UI_CONTRACT_CREATE_CONTRACT_TITLE",
         "CodeName_Hint": "SC_Seagull",
         "ScenePath": "assembly:/_pro/scenes/missions/salty/mission_seagull/scene_seagull_sandbox.entity",
@@ -62,7 +1302,7 @@ const contracts = [{
           ]
     },
     "Metadata": {
-        "Location": "LOCATION_SALTY_SEAGULL",
+        "Location": "LOCATION_HANTU",
         "Title": "UI_CONTRACT_CREATE_CONTRACT_TITLE",
         "CodeName_Hint": "SC_Seagull",
         "ScenePath": "assembly:/_pro/scenes/missions/salty/mission_seagull/scene_seagull_sandbox.entity",
@@ -81,80 +1321,17 @@ const contracts = [{
     "UserData": {}
 }]
 
-var LOCATION_SALTY_SEAGULL = "LOCATION_SALTY_SEAGULL"
-var LOCATION_SALTY_NIGHT = "LOCATION_SALTY_NIGHT"
+/**
+ * @param {Controller} controller
+ */
 
-var DaytimeLocationData = {
-		Id: "LOCATION_SALTY_SEAGULL",
-		Type: "location",
-		Subtype: "sublocation",
-		GameAsset: null,
-		ImageId: "",
-		RMTPrice: -1,
-		GamePrice: -1,
-		IsPurchasable: false,
-		IsPublished: true,
-		IsDroppable: false,
-		Capabilities: [],
-		Qualities: {},
-		Properties: {
-			ParentLocation: "LOCATION_PARENT_SALTY",
-			Icon: "images/locations/location_salty/tile.jpg",
-			Background: "images/contracts/seagull/tile_background.jpg",
-			DlcImage: "images/livetile/dlc/tile_hitman3.jpg",
-			DlcName: "GAME_STORE_METADATA_S3_GAME_TITLE",
-			LockedIcon: "images/contracts/seagull/tile_background.jpg",
-			IsLocked: false,
-			UpcomingContent: false,
-			UpcomingKey: "UI_MENU_LIVETILE_CONTENT_UPCOMING_HEADLINE",
-			Order: 69,
-			Season: 2,
-			ProgressionKey: "LOCATION_SALTY",
-			CreateContractId: "00c57709-e049-44c9-a1b3-7655e19884fd",
-			RequiredResources: ["[assembly:/_pro/scenes/missions/salty/mission_seagull/scene_seagull_sandbox.entity].entitytemplate"],
-			Entitlements: ["LOCATION_SALTY"]
-		},
-		Guid: "a24c04e8-1bc2-45a2-b370-6fc1bcac488f",
-		Rarity: null
-	}
+module.exports = function TraditionsOfTheTrade(controller) {
+    controller.hooks.onUserLogin.tap(
+        "Sandbox Hantu Port",
+        async (version, userId) => {
+           
 
-var NighttimeLocationData = {
-		Id: "LOCATION_SALTY_NIGHT",
-		Type: "location",
-		Subtype: "sublocation",
-		GameAsset: null,
-		ImageId: "",
-		RMTPrice: -1,
-		GamePrice: -1,
-		IsPurchasable: false,
-		IsPublished: true,
-		IsDroppable: false,
-		Capabilities: [],
-		Qualities: {},
-		Properties: {
-			ParentLocation: "LOCATION_PARENT_SALTY",
-			Icon: "images/hantunight.jpg",
-			Background: "images/contracts/seagull/tile_background.jpg",
-			DlcImage: "images/livetile/dlc/tile_hitman3.jpg",
-			DlcName: "GAME_STORE_METADATA_S3_GAME_TITLE",
-			LockedIcon: "images/contracts/seagull/tile_background.jpg",
-			IsLocked: false,
-			UpcomingContent: false,
-			UpcomingKey: "UI_MENU_LIVETILE_CONTENT_UPCOMING_HEADLINE",
-			Order: 69,
-			Season: 2,
-			ProgressionKey: "LOCATION_SALTY",
-			CreateContractId: "00c57709-e049-44c9-a1b2-7655e19884fd",
-			RequiredResources: ["[assembly:/_pro/scenes/missions/salty/mission_seagull/scene_seagull_sandbox.entity].entitytemplate"],
-			Entitlements: ["LOCATION_SALTY"]
-		},
-		Guid: "245cc871-c09e-46c8-a708-e47376f509d2",
-		Rarity: null
-	}
-
- module.exports = function SandboxHantuPlugin(controller) {
-	
-    controller.hooks.getContractManifest.tap("SandboxHantu", (id) => {        
+            controller.hooks.getContractManifest.tap("SandboxHantu", (id) => {        
         if (id === "00e57709-e049-44c9-a2c3-7655e19884fb") {
             return {
                 "Data": {
@@ -313,7 +1490,7 @@ var NighttimeLocationData = {
                 },
                 "Metadata": {
                     "DebriefingVideo": "debriefing_seagull",
-                    "Location": "LOCATION_SALTY_SEAGULL",
+                    "Location": "LOCATION_HANTU",
                     "Title": "UI_CONTRACT_SEAGULL_TITLE",
                     "CodeName_Hint": "SC_Seagull",
                     "ScenePath": "assembly:/_pro/scenes/missions/salty/mission_seagull/scene_seagull_sandbox.entity",
@@ -351,11 +1528,195 @@ var NighttimeLocationData = {
         controller.addMission(contract)
 
     })
+            controller.configManager.configs.LocationsData["parents"][
+                "LOCATION_PARENT_HANTU"
+            ] = {
+        "Id": "LOCATION_PARENT_HANTU",
+        "Guid": "6afc58da-71f4-4963-8e6f-dee48df68e14",
+        "Type": "location",
+        "Subtype": "location",
+        "ImageId": null,
+        "RMTPrice": -1,
+        "GamePrice": -1,
+        "IsPurchasable": false,
+        "IsPublished": true,
+        "IsDroppable": false,
+        "Capabilities": [],
+        "Qualities": {},
+        "Properties": {
+            "Icon": "images/locations/LOCATION_SALTY/tile.jpg",
+            "Background": "images/locations/LOCATION_SALTY/background.jpg",
+            "DlcImage": "images/livetile/dlc/Tile_Location_salty.jpg",
+            "DlcName": "GAME_STORE_METADATA_S3_DLC_LOCATION_SALTY_TITLE",
+            "IsLocked": false,
+            "UpcomingContent": false,
+            "Order": 160,
+            "ProgressionKey": "LOCATION_HANTU",
+            "HideProgression": true,
+            "Season": 2,
+            "RequiredResources": [
+                "[assembly:/_pro/scenes/missions/salty/mission_seagull/scene_seagull_sandbox.entity].entitytemplate"
+            ],
+            "Entitlements": [
+                "LOCATION_SALTY"
+            ]
+        }
+    }
 
-    controller.configManager.configs.LocationsData.parents.LOCATION_PARENT_SALTY.Properties.Order = 160
-    controller.configManager.configs.LocationsData.children[LOCATION_SALTY_SEAGULL] = DaytimeLocationData
-    controller.configManager.configs.LocationsData.children[LOCATION_SALTY_NIGHT] = NighttimeLocationData
+            controller.configManager.configs.LocationsData["children"][
+                "LOCATION_HANTU"
+            ] = {
+        "Id": "LOCATION_HANTU",
+        "Guid": "74f54f43-a003-4884-aacc-7aa9f2024870",
+        "Type": "location",
+        "Subtype": "sublocation",
+        "ImageId": null,
+        "RMTPrice": -1,
+        "GamePrice": -1,
+        "IsPurchasable": false,
+        "IsPublished": true,
+        "IsDroppable": false,
+        "Capabilities": [],
+        "Qualities": {},
+        "Properties": {
+            "ParentLocation": "LOCATION_PARENT_HANTU",
+            "Icon": "images/locations/LOCATION_SALTY/tile.jpg",
+            "Background": "images/locations/LOCATION_SALTY/background.jpg",
+            "DlcImage": "images/livetile/dlc/Tile_Location_salty.jpg",
+            "DlcName": "GAME_STORE_METADATA_S3_DLC_LOCATION_SALTY_TITLE",
+            "IsLocked": false,
+            "UpcomingContent": false,
+            "Order": 160,
+            "ProgressionKey": "LOCATION_SALTY",
+            "HideProgression": false,
+            "Season": 2,
+            "RequiredResources": [
+                "[assembly:/_pro/scenes/missions/salty/mission_seagull/scene_seagull_sandbox.entity].entitytemplate"
+            ],
+            "Entitlements": [
+                "LOCATION_SALTY"
+            ]
+        }
+    }
+            controller.configManager.configs.LocationsData["parents"] =
+                Object.entries(
+                    controller.configManager.configs.LocationsData[
+                        "parents"
+                    ]
+                )
+                    .sort(
+                        (a, b) =>
+                            a[1]["Properties"]["Order"] -
+                            b[1]["Properties"]["Order"]
+                    )
+                    .reduce(
+                        (obj, [key, value]) => ({
+                            ...obj,
+                            [key]: value
+                        }),
+                        {}
+                    )
 
-    log(LogLevel.INFO, "[Sandbox Hantu] Plugin successfully loaded. Access via Destinations menu")
+            controller.configManager.configs.LocationsData["children"] =
+                Object.entries(
+                    controller.configManager.configs.LocationsData[
+                        "children"
+                    ]
+                )
+                    .sort(
+                        (a, b) =>
+                            a[1]["Properties"]["Order"] -
+                            b[1]["Properties"]["Order"]
+                    )
+                    .reduce(
+                        (obj, [key, value]) => ({
+                            ...obj,
+                            [key]: value
+                        }),
+                        {}
+                    )
+
+           
+
+            controller.configManager.configs["PlayerProfilePage"][
+                "PlayerProfileXp"
+            ]["Seasons"][0]["Locations"].push({
+                LocationId: "LOCATION_PARENT_HANTU",
+                Xp: 0,
+                ActionXp: 0,
+                LocationProgression: {
+                    Level: 1,
+                    MaxLevel: 5
+                }
+            })
+
+            // Add area discovered persistentBools to AreaMap
+            const persistentBools = [
+                "49915648-cbac-45c4-aab4-342e486fd6d0",
+  "49915648-cbac-45c4-aab4-342e486fd6d5",
+  "49915648-cbac-45c4-aab4-342e486fd6d2",
+  "49915648-cbac-45c4-aab4-342e486fd6d3",
+  "49915648-cbac-45c4-aab4-342e486fd6d4",
+  "49915648-cbac-45c4-aab4-342e486fd6d1",
+  "49915648-cbac-45c4-aab4-342e486fd6d7",
+  "49915648-cbac-45c4-aab4-342e486fd6d6",
+  "49915648-cbac-45c4-aab4-342e486fd6d8",
+  "49915648-cbac-45c4-aab4-342e486fd6d9",
+  "49915648-cbac-45c4-aab4-342e486fd6e0",
+  "49915648-cbac-45c4-aab4-342e486fd6e1",
+  "49915648-cbac-45c4-aab4-342e486fd6e2",
+  "49915648-cbac-45c4-aab4-342e486fd6e3",
+  "49915648-cbac-45c4-aab4-342e486fd6e4"
+            ]
+
+            // area discovered challenge UUID
+            persistentBools.forEach(
+                (bool) =>
+                    (controller.configManager.configs["AreaMap"][bool] =
+                        "adc0e41e-f859-4d16-9a2a-7b92a9f8c3d1")
+            )
+
+            for (const group of hantuChallenges) {
+                controller.challengeService.registerGroup(
+                    group,
+                    "LOCATION_PARENT_HANTU",
+                    "h3"
+                )
+
+                controller.challengeService.registerChallengeList(
+                    group.Challenges,
+                    group.CategoryId,
+                    "LOCATION_PARENT_HANTU",
+                    "h3"
+                )
+            }
+
+            const userData = getUserData(userId, version)
+            if (
+                !userData.Extensions.progression.Locations[
+                    "LOCATION_PARENT_HANTU"
+                ]
+            ) {
+                log(
+                    LogLevel.INFO,
+                    "[Sandbox Hantu Port] LOCATION_PARENT_HANTU not found in userdata. Creating entry..."
+                )
+                userData.Extensions.progression.Locations[
+                    "LOCATION_PARENT_HANTU"
+                ] = {
+                    Xp: 0,
+                    Level: 1,
+                    PreviouslySeenXp: 0
+                }
+            }
+
+            controller.masteryService.registerMasteryData(hantuMastery)
+            controller.masteryService.rebuildDropIndexes("h3")
+            defaultSuits["LOCATION_PARENT_HANTU"] =
+                "TOKEN_OUTFIT_REWARD_GREENLAND_HERO_TRAININGSUITWITHGLOVES"
+
+            log(LogLevel.INFO, "[Sandbox Hantu Port] Plugin active.")
+        }
+    )
 }
 

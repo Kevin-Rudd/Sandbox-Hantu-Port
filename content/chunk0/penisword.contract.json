@@ -3,12 +3,12 @@
         "EnableSaving": true,
         "EnableExits": {
             "$eq": [
-              "$80621eca-eddf-4167-a9fe-912e8f476b73",
-              "$0b6ae576-32d0-4d09-990a-ab16e9987bae",
-              "$dd100889-2a9e-4ed0-91c2-b780ae77e53f",
-              "Completed"
+                "$80621eca-eddf-4167-a9fe-912e8f476b73",
+                "$0b6ae576-32d0-4d09-990a-ab16e9987bae",
+                "$dd100889-2a9e-4ed0-91c2-b780ae77e53f",
+                "Completed"
             ]
-          },
+        },
         "Objectives": [
             {
                 "Comment": "--- Primary Target 1 ---",
@@ -20,7 +20,8 @@
                         "RepositoryId": "22283ca4-89cf-4235-be1d-4f76cd1bd321"
                     }
                 }
-            }, {
+            },
+            {
                 "Comment": "--- Primary Target 2 ---",
                 "Id": "0b6ae576-32d0-4d09-990a-ab16e9987bae",
                 "Primary": true,
@@ -30,7 +31,8 @@
                         "RepositoryId": "55334e2d-45c6-41b3-920e-aeb5c5111b37"
                     }
                 }
-            }, {
+            },
+            {
                 "Comment": "--- Primary Target 3 ---",
                 "Id": "dd100889-2a9e-4ed0-91c2-b780ae77e53f",
                 "Primary": true,
@@ -40,7 +42,8 @@
                         "RepositoryId": "0a4e517a-e1e1-41d7-af91-751bc663df35"
                     }
                 }
-            }, {
+            },
+            {
                 "Comment": "----- Do not Eliminate Main Hostage -----",
                 "Id": "0b935cd6-8ca4-4094-81a4-2b1c24465cee",
                 "Primary": true,
@@ -72,7 +75,8 @@
                         }
                     }
                 }
-            }, {
+            },
+            {
                 "Id": "22bdf176-4ca4-4075-9ce3-ea792392983e",
                 "Type": "statemachine",
                 "Category": "condition",
@@ -99,9 +103,13 @@
                         }
                     }
                 }
-            }, {
+            },
+            {
                 "Activation": {
-                    "$eq": ["$22bdf176-4ca4-4075-9ce3-ea792392983e", "Completed"]
+                    "$eq": [
+                        "$22bdf176-4ca4-4075-9ce3-ea792392983e",
+                        "Completed"
+                    ]
                 },
                 "Id": "bee28940-3092-4639-b24a-5c7e16e94d07",
                 "BriefingText": "$loc UI_CONTRACT_ELUSIVE_STATE_FAILED",
@@ -139,23 +147,30 @@
                 }
             }
         ],
-        "Bricks": ["assembly:/_pro/scenes/missions/Salty/mission_seagull/mission_seagull_sandbox.brick"],
-        "GameDifficulties": [{
-            "Difficulty": "easy",
-            "Bricks": []
-        }, {
-            "Difficulty": "normal",
-            "Bricks": []
-        }, {
-            "Difficulty": "hard",
-            "Bricks": ["assembly:/_pro/scenes/missions/salty/mission_seagull/difficulty_hard_hantu.brick"]
-        }
-    ],
+        "Bricks": [
+            "assembly:/_pro/scenes/missions/Salty/mission_seagull/mission_seagull_sandbox.brick"
+        ],
+        "GameDifficulties": [
+            {
+                "Difficulty": "easy",
+                "Bricks": []
+            },
+            {
+                "Difficulty": "normal",
+                "Bricks": []
+            },
+            {
+                "Difficulty": "hard",
+                "Bricks": [
+                    "assembly:/_pro/scenes/missions/salty/mission_seagull/difficulty_hard_hantu.brick"
+                ]
+            }
+        ],
         "GameChangers": []
     },
     "Metadata": {
         "DebriefingVideo": "debriefing_seagull",
-        "Location": "LOCATION_SALTY_SEAGULL",
+        "Location": "LOCATION_HANTU",
         "Title": "UI_CONTRACT_SEAGULL_TITLE",
         "CodeName_Hint": "SC_Seagull",
         "ScenePath": "assembly:/_pro/scenes/missions/salty/mission_seagull/scene_seagull_sandbox.entity",
@@ -171,7 +186,16 @@
         "TileImage": "images/sandbox_tile.jpg",
         "BriefingVideo": "briefing_seagull",
         "BackgroundImage": "images/contracts/seagull/tile_background.jpg",
-        "Entitlements": ["LOCATION_SALTY"]
+        "Entitlements": [
+            "LOCATION_SALTY"
+        ]
     },
-    "UserData": {}
+    "UserData": {},
+    "SMF": {
+        "destinations": {
+            "addToDestinations": true,
+            "peacockIntegration": true,
+            "narrativeContext": "Mission"
+        }
+    }
 }

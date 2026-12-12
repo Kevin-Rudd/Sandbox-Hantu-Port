@@ -12,7 +12,7 @@
     },
     "STARTING_LOCATION_SALTY_SEAGULL_FRONT": {
         "Id": "STARTING_LOCATION_SALTY_SEAGULL_FRONT",
-        "Guid": "deb39a7a-1ef3-4a47-a29c-06015f67edc7",
+        "Guid": "deb39a7a-1ef3-4a47-a29c-06015f67edc6",
         "Type": "access",
         "Subtype": "startinglocation",
         "ImageId": null,
@@ -29,8 +29,8 @@
             "Equip": []
         },
         "Rarity": null
-    }, "FIREARMS_SC_SEAGULL_HM_LVL_3": {
-        "Id": "FIREARMS_SC_SEAGULL_HM_LVL_3",
+    }, "HANTU_MASTERY_LVL_3": {
+        "Id": "HANTU_MASTERY_LVL_3",
         "Guid": "deb39a7a-1ef3-4a47-a29c-06015f67edc7",
         "Type": "access",
         "Subtype": "startinglocation",
@@ -44,34 +44,34 @@
         "Qualities": {},
         "Properties": {
             "Location": "LOCATION_PARENT_SALTY",
-            "RepositoryId": "60462da-cacc-4fc4-b25b-6d103c512241",
-            "Equip": [],
-            "UnlockOrder": 1
-        },
-        "Rarity": null
-    }, "FIREARMS_SC_SEAGULL_HM_LVL_5": {
-        "Id": "FIREARMS_SC_SEAGULL_HM_LVL_5",
-        "Guid": "deb39a7a-1ef3-4a47-a29c-06015f67edc7",
-        "Type": "access",
-        "Subtype": "startinglocation",
-        "ImageId": null,
-        "RMTPrice": -1,
-        "GamePrice": -1,
-        "IsPurchasable": false,
-        "IsPublished": true,
-        "IsDroppable": false,
-        "Capabilities": [],
-        "Qualities": {},
-        "Properties": {
-            "Location": "LOCATION_PARENT_SALTY",
-            "RepositoryId": "60462da-cacc-4fc4-b25b-6d103c512242",
+            "RepositoryId": "e690549c-d035-46fe-b175-2b73e1c048d1",
             "Equip": [],
             "UnlockOrder": 2
         },
         "Rarity": null
+    }, "HANTU_MASTERY_LVL_5": {
+        "Id": "HANTU_MASTERY_LVL_5",
+        "Guid": "deb39a7a-1ef3-4a47-a29c-06015f67edc8",
+        "Type": "access",
+        "Subtype": "startinglocation",
+        "ImageId": null,
+        "RMTPrice": -1,
+        "GamePrice": -1,
+        "IsPurchasable": false,
+        "IsPublished": true,
+        "IsDroppable": false,
+        "Capabilities": [],
+        "Qualities": {},
+        "Properties": {
+            "Location": "LOCATION_PARENT_SALTY",
+            "RepositoryId": "e690549c-d035-46fe-b175-2b73e1c048d2",
+            "Equip": [],
+            "UnlockOrder": 4
+        },
+        "Rarity": null
     }, 
-    "FIREARMS_SC_SEAGULL_HM_LVL_2": {
-        "Id": "FIREARMS_SC_SEAGULL_HM_LVL_2",
+    "HANTU_MASTERY_LVL_2": {
+        "Id": "HANTU_MASTERY_LVL_2",
         "Guid": "d373d22b-8469-43e6-8b5a-2bb20de2c931",
         "Type": "agencypickup",
         "Subtype": "small",
@@ -89,8 +89,8 @@
         },
         "Rarity": null
     }, 
-    "FIREARMS_SC_SEAGULL_HM_LVL_4": {
-        "Id": "FIREARMS_SC_SEAGULL_HM_LVL_4",
+    "HANTU_MASTERY_LVL_4": {
+        "Id": "HANTU_MASTERY_LVL_4",
         "Guid": "d373d22b-8469-43e6-8b5a-2bb20de2c930",
         "Type": "agencypickup",
         "Subtype": "large",
@@ -104,8 +104,38 @@
         "Qualities": {},
         "Properties": {
             "RepositoryId": "384c9fcb-6f7f-41b9-9029-cc6b3f583353",
-            "UnlockOrder": 2
+            "UnlockOrder": 3
         },
         "Rarity": null
+    },
+    "FIREARMS_HERO_SNIPER_RUBY_RUDE_B": {
+        "Id": "FIREARMS_HERO_SNIPER_RUBY_RUDE_B",
+        "Guid": "2c4fd6af-2bd1-48b1-9131-f8e5ffc910eb",
+        "Type": "weapon",
+        "Subtype": "sniperrifle",
+        "ImageId": "",
+        "RMTPrice": 99,
+        "GamePrice": 99,
+        "IsPurchasable": false,
+        "IsPublished": true,
+        "IsDroppable": false,
+        "Capabilities": [],
+        "Qualities": {},
+        "Properties": {
+            "Gameplay": {
+                "range": 1.0,
+                "damage": 1.0,
+                "clipsize": 0.2,
+                "rateoffire": 0.3
+            },
+            "Name": "firearms_hero_sniper_sc_rude_ruby_name",
+            "Description": "firearms_hero_sniper_sc_rude_ruby_desc",
+            "Quality": 4,
+            "Rarity": "common",
+            "LoadoutSlot": "carriedweapon",
+            "RepositoryId": "58cef3b5-9b24-45c1-bf86-60f9958ae013",
+            "UnlockOrder": 5
+        },
+        "Rarity": "common"
     }
 }
