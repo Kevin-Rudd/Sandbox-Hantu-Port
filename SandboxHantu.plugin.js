@@ -135,107 +135,11 @@ const hantuChallenges = [
                     },
                     "Tags": ["story", "assassination"],
                     "InclusionData": {
-                        "ContractIds": ["00e57709-e049-44c9-a2c3-7655e19884fb"]
+                        "ContractIds": ["00e57709-e049-44c9-a2c3-7655e19884fb",
+"00e57709-e049-44c9-a2c3-7655e19884fd"]
                     }
                 },
-                {
-                    "Id": "adc0e41e-f859-4d16-9a2a-7b92a9f8c3c1",
-                    "Name": "UI_CHALLENGES_SEAGULL_ALL_HEADSHOTS_NAME",
-                    "ImageName": "images/challenges/salty/seagull_all_headshots.jpg",
-                    "Description": "UI_CHALLENGES_SEAGULL_ALL_HEADSHOTS_DESC",
-                    "Rewards": {
-                        "MasteryXP": 1000
-                    },
-                    "Drops": [],
-                    "IsPlayable": true,
-                    "IsLocked": false,
-                    "HideProgression": true,
-                    "CategoryName": "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
-                    "Icon": "challenge_category_assassination",
-                    "LocationId": "LOCATION_PARENT_HANTU",
-                    "ParentLocationId": "LOCATION_PARENT_HANTU",
-                    "Type": "contract",
-                    "DifficultyLevels": [],
-                    "OrderIndex": 10000,
-                    "XpModifier": {},
-                    "RuntimeType": "Hit",
-                    "Definition": {
-                        "Constants": {
-                            "Goal": 3
-                        },
-                        "Context": {
-                            "Count": 0
-                        },
-                        "ContextListeners": {
-                            "Count": {
-                                "type": "challengecounter",
-                                "count": "$.Count",
-                                "total": "$.Goal"
-                            }
-                        },
-                        "Scope": "session",
-                        "States": {
-                            "Start": {
-                                "BodyguardEscaped": {
-                                    "Transition": "Failure"
-                                },
-                                "Kill": [
-                                    {
-                                        "Actions": {
-                                            "$inc": "Count"
-                                        },
-                                        "Condition": {
-                                            "$and": [
-                                                {
-                                                    "$eq": [
-                                                        "$Value.IsTarget",
-                                                        true
-                                                    ]
-                                                },
-                                                {
-                                                    "$eq": [
-                                                        "$Value.IsHeadshot",
-                                                        true
-                                                    ]
-                                                }
-                                            ]
-                                        }
-                                    },
-                                    {
-                                        "Condition": {
-                                            "$eq": ["$.Count", "$.Goal"]
-                                        },
-                                        "Transition": "Success"
-                                    },
-                                    {
-                                        "Condition": {
-                                            "$and": [
-                                                {
-                                                    "$eq": [
-                                                        "$Value.IsTarget",
-                                                        true
-                                                    ]
-                                                },
-                                                {
-                                                    "$eq": [
-                                                        "$Value.IsHeadshot",
-                                                        false
-                                                    ]
-                                                }
-                                            ]
-                                        },
-                                        "Transition": "Failure"
-                                    }
-                                ]
-                            }
-                        }
-                    },
-                    "Tags": ["story", "assassination"],
-                    "InclusionData": {
-                        "ContractIds": ["00e57709-e049-44c9-a2c3-7655e19884fb"]
-                    }
-                },
-                {
+               {
                     "Id": "adc0e41e-f859-4d16-9a2a-7b92a9f8c3c2",
                     "Name": "UI_CHALLENGES_SEAGULL_HEAVY_BURDEN_NAME",
                     "ImageName": "images/challenges/salty/seagull_heavy_burden.jpg",
@@ -360,7 +264,8 @@ const hantuChallenges = [
                     },
                     "Tags": ["story", "assassination"],
                     "InclusionData": {
-                        "ContractIds": ["00e57709-e049-44c9-a2c3-7655e19884fb"]
+                        "ContractIds": ["00e57709-e049-44c9-a2c3-7655e19884fb",
+"00e57709-e049-44c9-a2c3-7655e19884fd"]
                     }
                 },
                 {
@@ -397,7 +302,7 @@ const hantuChallenges = [
                                             {
                                                 "$eq": [
                                                     "$Value.KillMethodStrict",
-                                                    "accident_explosion"
+                                                    "explosion"
                                                 ]
                                             }
                                         ]
@@ -421,7 +326,7 @@ const hantuChallenges = [
                                             {
                                                 "$eq": [
                                                     "$Value.KillMethodStrict",
-                                                    "accident_explosion"
+                                                    "explosion"
                                                 ]
                                             }
                                         ]
@@ -445,7 +350,7 @@ const hantuChallenges = [
                                             {
                                                 "$eq": [
                                                     "$Value.KillMethodStrict",
-                                                    "accident_explosion"
+                                                    "explosion"
                                                 ]
                                             }
                                         ]
@@ -457,7 +362,8 @@ const hantuChallenges = [
                     },
                     "Tags": ["story", "assassination"],
                     "InclusionData": {
-                        "ContractIds": ["00e57709-e049-44c9-a2c3-7655e19884fb"]
+                        "ContractIds": ["00e57709-e049-44c9-a2c3-7655e19884fb",
+"00e57709-e049-44c9-a2c3-7655e19884fd"]
                     }
                 },
             
@@ -522,7 +428,8 @@ const hantuChallenges = [
                     },
                     "Tags": ["story", "assassination"],
                     "InclusionData": {
-                        "ContractIds": ["00e57709-e049-44c9-a2c3-7655e19884fb"]
+                        "ContractIds": ["00e57709-e049-44c9-a2c3-7655e19884fb",
+"00e57709-e049-44c9-a2c3-7655e19884fd"]
                     }
                 },
                 {
@@ -643,7 +550,7 @@ const hantuChallenges = [
 				ImageName:
 					"images/challenges/profile_challenges/generic_location_47_versatile.jpg",
 				Description:
-					"UI_CHALLENGES_MIAMI_47_MASTER_ASSASSIN_DESC",
+					"UI_CHALLENGES_GENERAL_47_MASTER_ASSASSIN_DESC",
 				Rewards: {
 					MasteryXP: 4000
 				},
@@ -1097,7 +1004,8 @@ const hantuChallenges = [
                     },
                     "Tags": ["story", "feats"],
                     "InclusionData": {
-                        "ContractIds": ["00e57709-e049-44c9-a2c3-7655e19884fb"]
+                        "ContractIds": ["00e57709-e049-44c9-a2c3-7655e19884fb",
+"00e57709-e049-44c9-a2c3-7655e19884fd"]
                     }
                 },
                 {
@@ -1156,7 +1064,8 @@ const hantuChallenges = [
                     },
                     "Tags": ["story", "feats"],
                     "InclusionData": {
-                        "ContractIds": ["00e57709-e049-44c9-a2c3-7655e19884fb"]
+                        "ContractIds": ["00e57709-e049-44c9-a2c3-7655e19884fb",
+"00e57709-e049-44c9-a2c3-7655e19884fd"]
                     }
                 },
                 {
@@ -1192,7 +1101,8 @@ const hantuChallenges = [
                     },
                     "Tags": ["story", "feats"],
                     "InclusionData": {
-                        "ContractIds": ["00e57709-e049-44c9-a2c3-7655e19884fb"]
+                        "ContractIds": ["00e57709-e049-44c9-a2c3-7655e19884fb",
+"00e57709-e049-44c9-a2c3-7655e19884fd"]
                     }
                 },
                 {
@@ -1228,16 +1138,17 @@ const hantuChallenges = [
                     },
                     "Tags": ["story", "feats"],
                     "InclusionData": {
-                        "ContractIds": ["00e57709-e049-44c9-a2c3-7655e19884fb"]
+                        "ContractIds": ["00e57709-e049-44c9-a2c3-7655e19884fb",
+"00e57709-e049-44c9-a2c3-7655e19884fd"]
                     }
                 },
                 {
                     "Id": "adc0e41e-f859-4d16-9a2a-7b92a9f8c3d6",
                     "Name": "UI_CHALLENGES_SEAGULL_SATELLITE_DISH_NAME",
                     "ImageName": "images/challenges/salty/seagull_satellite_dish.jpg",
-                    "Description": "UI_CHALLENGES_SEAGULL_SATELLITE_DISH_DESC",
+                    "Description": "UI_CHALLENGES_HANTU_SATELLITE_DISH_DESC",
                     "Rewards": {
-                        "MasteryXP": 1000
+                        "MasteryXP": 1500
                     },
                     "Drops": [],
                     "IsPlayable": true,
@@ -1264,7 +1175,8 @@ const hantuChallenges = [
                     },
                     "Tags": ["story", "feats"],
                     "InclusionData": {
-                        "ContractIds": ["00e57709-e049-44c9-a2c3-7655e19884fb"]
+                        "ContractIds": ["00e57709-e049-44c9-a2c3-7655e19884fb",
+"00e57709-e049-44c9-a2c3-7655e19884fd"]
                     }
                 }
 		]
@@ -1288,7 +1200,928 @@ const hantuChallenges = [
 		CategoryId: "classic",
 		Description: "",
 		OrderIndex: 4,
-		Challenges: []
+		Challenges: [{
+				Id: "adc0e41e-f859-4d16-9a2a-7b92a9f8c3d7",
+				Name: "UI_CHALLENGES_HIPPO_SUIT_ONLY_DIFFICULTY_EASY_NAME",
+				ImageName:
+					"images/challenges/profile_challenges/classics_normal_47_suit_only.jpg",
+				Description:
+					"UI_CHALLENGES_GENERAL_SUIT_ONLY_DESC",
+				Rewards: {
+					MasteryXP: 4000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName:
+					"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_CLASSIC",
+				Icon: "profile",
+				LocationId: "LOCATION_HANTU",
+				ParentLocationId: "LOCATION_PARENT_HANTU",
+				Type: "location",
+				DifficultyLevels: [
+					"easy"
+				],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Scope: "session",
+					Context: {},
+					States: {
+						Start: {
+							ContractStart: [
+								{
+									Condition: {
+										$eq: [
+											"$Value.IsHitmanSuit",
+											false
+										]
+									},
+									Transition: "Failure"
+								}
+							],
+							Disguise: {
+								Transition: "Failure"
+							},
+							ContractEnd: {
+								Transition: "Success"
+							}
+						}
+					}
+				},
+				Tags: [
+					"story",
+					"hard",
+					"classic",
+					"difficulty_easy"
+				],
+                    "InclusionData": {
+                        "ContractIds": ["00e57709-e049-44c9-a2c3-7655e19884fb",
+"00e57709-e049-44c9-a2c3-7655e19884fd"]
+                    }
+			},
+			{
+				Id: "adc0e41e-f859-4d16-9a2a-7b92a9f8c3d8",
+				Name: "UI_CHALLENGES_HIPPO_SNIPER_ASSASSIN_DIFFICULTY_EASY_NAME",
+				ImageName:
+					"images/challenges/profile_challenges/classics_normal_47_sniper_assassin.jpg",
+				Description:
+					"UI_CHALLENGES_GENERAL_SNIPER_ASSASSIN_DESC",
+				Rewards: {
+					MasteryXP: 4000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName:
+					"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_CLASSIC",
+				Icon: "profile",
+				LocationId: "LOCATION_HANTU",
+				ParentLocationId: "LOCATION_PARENT_HANTU",
+				Type: "location",
+				DifficultyLevels: [
+					"easy"
+				],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Context: {
+						Witnesses: [],
+						Targets: [],
+						RecordingDestroyed: true,
+						SniperKillSierraCar: false
+					},
+					Scope: "session",
+					"States": {
+                            "Start": {
+                                "ContractEnd": {
+                                    "Condition": {
+                                        "$and": [
+                                            {
+                                                "$eq": [
+                                                    true,
+                                                    "$.RecordingDestroyed"
+                                                ]
+                                            },
+                                            {
+                                                "$all": {
+                                                    "in": "$.Witnesses",
+                                                    "?": {
+                                                        "$any": {
+                                                            "in": "$.Targets",
+                                                            "?": {
+                                                                "$eq": [
+                                                                    "$.#",
+                                                                    "$.##"
+                                                                ]
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        ]
+                                    },
+                                    "Transition": "Success"
+                                },
+                                "Witnesses": {
+                                    "Condition": {
+                                        "$any": {
+                                            "in": "$Value",
+                                            "?": {
+                                                "$pushunique": [
+                                                    "Witnesses",
+                                                    "$.#"
+                                                ]
+                                            }
+                                        }
+                                    }
+                                },
+                                "Spotted": {
+                                    "Condition": {
+                                        "$any": {
+                                            "in": "$Value",
+                                            "?": {
+                                                "$pushunique": [
+                                                    "Witnesses",
+                                                    "$.#"
+                                                ]
+                                            }
+                                        }
+                                    }
+                                },
+                                "SniperKillSierraCar": {
+                                    "$set": ["SniperKillSierraCar", true]
+                                },
+                                "Kill": [
+                                    {
+                                        "Condition": {
+                                            "$or": [
+                                                {
+                                                    "$and": [
+                                                        {
+                                                            "$not": {
+                                                                "$contains": [
+                                                                    "$Value.KillItemCategory",
+                                                                    "sniperrifle"
+                                                                ]
+                                                            }
+                                                        },
+                                                        {
+                                                            "$eq": [
+                                                                "$Value.IsTarget",
+                                                                true
+                                                            ]
+                                                        },
+                                                        {
+                                                            "$or": [
+                                                                {
+                                                                    "$not": {
+                                                                        "$eq": [
+                                                                            "$Value.RepositoryId",
+                                                                            "c0ab162c-1502-40d5-801f-c5471289d6b7"
+                                                                        ]
+                                                                    }
+                                                                },
+                                                                {
+                                                                    "$and": [
+                                                                        {
+                                                                            "$eq": [
+                                                                                "$Value.RepositoryId",
+                                                                                "c0ab162c-1502-40d5-801f-c5471289d6b7"
+                                                                            ]
+                                                                        },
+                                                                        {
+                                                                            "$eq": [
+                                                                                "$.SniperKillSierraCar",
+                                                                                false
+                                                                            ]
+                                                                        }
+                                                                    ]
+                                                                }
+                                                            ]
+                                                        }
+                                                    ]
+                                                },
+                                                {
+                                                    "$and": [
+                                                        {
+                                                            "$eq": [
+                                                                "$Value.IsTarget",
+                                                                false
+                                                            ]
+                                                        },
+                                                        {
+                                                            "$not": {
+                                                                "$eq": [
+                                                                    "$Value.KillContext",
+                                                                    1
+                                                                ]
+                                                            }
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        },
+                                        "Transition": "Failure"
+                                    },
+                                    {
+                                        "Condition": {
+                                            "$and": [
+                                                {
+                                                    "$eq": [
+                                                        "$Value.IsTarget",
+                                                        false
+                                                    ]
+                                                },
+                                                {
+                                                    "$eq": [
+                                                        "$Value.KillContext",
+                                                        1
+                                                    ]
+                                                }
+                                            ]
+                                        },
+                                        "Actions": {
+                                            "$pushunique": [
+                                                "Targets",
+                                                "$Value.RepositoryId"
+                                            ]
+                                        }
+                                    },
+                                    {
+                                        "Condition": {
+                                            "$eq": ["$Value.IsTarget", true]
+                                        },
+                                        "Actions": {
+                                            "$pushunique": [
+                                                "Targets",
+                                                "$Value.RepositoryId"
+                                            ]
+                                        }
+                                    }
+                                ],
+                                "CrowdNPC_Died": {
+                                    "Transition": "Failure"
+                                },
+                                "SecuritySystemRecorder": [
+                                    {
+                                        "Actions": {
+                                            "$set": [
+                                                "RecordingDestroyed",
+                                                false
+                                            ]
+                                        },
+                                        "Condition": {
+                                            "$eq": ["$Value.event", "spotted"]
+                                        }
+                                    },
+                                    {
+                                        "Actions": {
+                                            "$set": ["RecordingDestroyed", true]
+                                        },
+                                        "Condition": {
+                                            "$or": [
+                                                {
+                                                    "$eq": [
+                                                        "$Value.event",
+                                                        "erased"
+                                                    ]
+                                                },
+                                                {
+                                                    "$eq": [
+                                                        "$Value.event",
+                                                        "destroyed"
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    }
+                                ]
+                            }
+                        }
+                    },
+                    "Tags": [
+                        "story",
+                        "hard",
+                        "sniper",
+                        "classic",
+                        "difficulty_easy"
+                    ],
+                    "InclusionData": {
+                        "ContractIds": ["00e57709-e049-44c9-a2c3-7655e19884fb",
+"00e57709-e049-44c9-a2c3-7655e19884fd"]
+                    }
+                },
+			{
+				Id: "adc0e41e-f859-4d16-9a2a-7b92a9f8c3d9",
+				Name: "UI_CHALLENGES_HIPPO_SILENT_ASSASSIN_DIFFICULTY_EASY_NAME",
+				ImageName:
+					"images/challenges/profile_challenges/classics_normal_47_silent_assassin.jpg",
+				Description:
+					"UI_CHALLENGES_GENERAL_SILENT_ASSASSIN_DESC",
+				Rewards: {
+					MasteryXP: 4000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName:
+					"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_CLASSIC",
+				Icon: "profile",
+				LocationId: "LOCATION_HANTU",
+				ParentLocationId: "LOCATION_PARENT_HANTU",
+				Type: "location",
+				DifficultyLevels: [
+					"easy"
+				],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Context: {
+						Witnesses: [],
+						KilledTargets: [],
+						RecordingDestroyed: true,
+						LastAccidentTime: 0
+					},
+					Scope: "session",
+					States: {
+						Start: {
+							ContractEnd: {
+								Condition: {
+									$and: [
+										{
+											$eq: [
+												true,
+												"$.RecordingDestroyed"
+											]
+										},
+										{
+											$all: {
+												in: "$.Witnesses",
+												"?": {
+													$any: {
+														in: "$.KilledTargets",
+														"?": {
+															$eq: [
+																"$.#",
+																"$.##"
+															]
+														}
+													}
+												}
+											}
+										}
+									]
+								},
+								Transition: "Success"
+							},
+							AccidentBodyFound: {
+								$set: [
+									"LastAccidentTime",
+									"$Timestamp"
+								]
+							},
+							Witnesses: {
+								Condition: {
+									$any: {
+										in: "$Value",
+										"?": {
+											$pushunique: [
+												"Witnesses",
+												"$.#"
+											]
+										}
+									}
+								}
+							},
+							Spotted: {
+								Condition: {
+									$any: {
+										in: "$Value",
+										"?": {
+											$pushunique: [
+												"Witnesses",
+												"$.#"
+											]
+										}
+									}
+								}
+							},
+							Kill: [
+								{
+									Condition: {
+										$and: [
+											{
+												$eq: [
+													"$Value.IsTarget",
+													false
+												]
+											},
+											{
+												$not: {
+													$eq: [
+														"$Value.KillContext",
+														1
+													]
+												}
+											}
+										]
+									},
+									Transition: "Failure"
+								},
+								{
+									Condition: {
+										$and: [
+											{
+												$eq: [
+													"$Value.IsTarget",
+													false
+												]
+											},
+											{
+												$eq: [
+													"$Value.KillContext",
+													1
+												]
+											}
+										]
+									},
+									Actions: {
+										$pushunique: [
+											"KilledTargets",
+											"$Value.RepositoryId"
+										]
+									}
+								},
+								{
+									Condition: {
+										$eq: [
+											"$Value.IsTarget",
+											true
+										]
+									},
+									Actions: {
+										$pushunique: [
+											"KilledTargets",
+											"$Value.RepositoryId"
+										]
+									}
+								}
+							],
+							CrowdNPC_Died: {
+								Transition: "Failure"
+							},
+							MurderedBodySeen: [
+								{
+									Condition: {
+										$eq: [
+											"$Value.IsWitnessTarget",
+											true
+										]
+									},
+									Actions: {
+										$pushunique: [
+											"Witnesses",
+											"$Value.Witness"
+										]
+									}
+								},
+								{
+									Condition: {
+										$and: [
+											{
+												$eq: [
+													"$Value.IsWitnessTarget",
+													false
+												]
+											},
+											{
+												$not: {
+													$eq: [
+														"$.LastAccidentTime",
+														"$Timestamp"
+													]
+												}
+											}
+										]
+									},
+									Transition: "Failure"
+								}
+							],
+							SecuritySystemRecorder: [
+								{
+									Actions: {
+										$set: [
+											"RecordingDestroyed",
+											false
+										]
+									},
+									Condition: {
+										$eq: [
+											"$Value.event",
+											"spotted"
+										]
+									}
+								},
+								{
+									Actions: {
+										$set: [
+											"RecordingDestroyed",
+											true
+										]
+									},
+									Condition: {
+										$or: [
+											{
+												$eq: [
+													"$Value.event",
+													"erased"
+												]
+											},
+											{
+												$eq: [
+													"$Value.event",
+													"destroyed"
+												]
+											}
+										]
+									}
+								}
+							]
+						}
+					}
+				},
+				Tags: [
+					"story",
+					"hard",
+					"classic",
+					"difficulty_easy"
+				],
+                    "InclusionData": {
+                        "ContractIds": ["00e57709-e049-44c9-a2c3-7655e19884fb",
+"00e57709-e049-44c9-a2c3-7655e19884fd"]
+                    }
+			},
+			{
+				Id: "adc0e41e-f859-4d16-9a2a-7b92a9f8c3e1",
+				Name: "UI_CHALLENGES_HIPPO_SILENT_ASSASSIN_SUIT_DIFFICULTY_EASY_NAME",
+				ImageName:
+					"images/challenges/profile_challenges/classics_normal_47_sa_suit.jpg",
+				Description:
+					"UI_CHALLENGES_GENERAL_SILENT_ASSASSIN_SUIT_DESC",
+				Rewards: {
+					MasteryXP: 4000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName:
+					"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_CLASSIC",
+				Icon: "profile",
+				LocationId: "LOCATION_HANTU",
+				ParentLocationId: "LOCATION_PARENT_HANTU",
+				Type: "location",
+				DifficultyLevels: [
+					"easy"
+				],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Context: {
+						Witnesses: [],
+						Targets: [],
+						RecordingDestroyed: true,
+						LastAccidentTime: 0
+					},
+					Scope: "session",
+					States: {
+						Start: {
+							ContractEnd: {
+								Condition: {
+									$and: [
+										{
+											$eq: [
+												true,
+												"$.RecordingDestroyed"
+											]
+										},
+										{
+											$all: {
+												in: "$.Witnesses",
+												"?": {
+													$any: {
+														in: "$.Targets",
+														"?": {
+															$eq: [
+																"$.#",
+																"$.##"
+															]
+														}
+													}
+												}
+											}
+										}
+									]
+								},
+								Transition: "Success"
+							},
+							AccidentBodyFound: {
+								$set: [
+									"LastAccidentTime",
+									"$Timestamp"
+								]
+							},
+							Witnesses: {
+								Condition: {
+									$any: {
+										in: "$Value",
+										"?": {
+											$pushunique: [
+												"Witnesses",
+												"$.#"
+											]
+										}
+									}
+								}
+							},
+							Spotted: {
+								Condition: {
+									$any: {
+										in: "$Value",
+										"?": {
+											$pushunique: [
+												"Witnesses",
+												"$.#"
+											]
+										}
+									}
+								}
+							},
+							ContractStart: [
+								{
+									Condition: {
+										$eq: [
+											"$Value.IsHitmanSuit",
+											false
+										]
+									},
+									Transition: "Failure"
+								}
+							],
+							Kill: [
+								{
+									Condition: {
+										$and: [
+											{
+												$eq: [
+													"$Value.IsTarget",
+													false
+												]
+											},
+											{
+												$not: {
+													$eq: [
+														"$Value.KillContext",
+														1
+													]
+												}
+											}
+										]
+									},
+									Transition: "Failure"
+								},
+								{
+									Condition: {
+										$and: [
+											{
+												$eq: [
+													"$Value.IsTarget",
+													false
+												]
+											},
+											{
+												$eq: [
+													"$Value.KillContext",
+													1
+												]
+											}
+										]
+									},
+									Actions: {
+										$pushunique: [
+											"Targets",
+											"$Value.RepositoryId"
+										]
+									}
+								},
+								{
+									Condition: {
+										$eq: [
+											"$Value.IsTarget",
+											true
+										]
+									},
+									Actions: {
+										$pushunique: [
+											"Targets",
+											"$Value.RepositoryId"
+										]
+									}
+								}
+							],
+							CrowdNPC_Died: {
+								Transition: "Failure"
+							},
+							MurderedBodySeen: [
+								{
+									Condition: {
+										$eq: [
+											"$Value.IsWitnessTarget",
+											true
+										]
+									},
+									Actions: {
+										$pushunique: [
+											"Witnesses",
+											"$Value.Witness"
+										]
+									}
+								},
+								{
+									Condition: {
+										$and: [
+											{
+												$eq: [
+													"$Value.IsWitnessTarget",
+													false
+												]
+											},
+											{
+												$not: {
+													$eq: [
+														"$.LastAccidentTime",
+														"$Timestamp"
+													]
+												}
+											}
+										]
+									},
+									Transition: "Failure"
+								}
+							],
+							SecuritySystemRecorder: [
+								{
+									Actions: {
+										$set: [
+											"RecordingDestroyed",
+											false
+										]
+									},
+									Condition: {
+										$eq: [
+											"$Value.event",
+											"spotted"
+										]
+									}
+								},
+								{
+									Actions: {
+										$set: [
+											"RecordingDestroyed",
+											true
+										]
+									},
+									Condition: {
+										$or: [
+											{
+												$eq: [
+													"$Value.event",
+													"erased"
+												]
+											},
+											{
+												$eq: [
+													"$Value.event",
+													"destroyed"
+												]
+											}
+										]
+									}
+								}
+							],
+							Disguise: {
+								Transition: "Failure"
+							}
+						}
+					}
+				},
+				Tags: [
+					"story",
+					"hard",
+					"suitonly",
+					"classic",
+					"difficulty_easy"
+				],
+                    "InclusionData": {
+                        "ContractIds": ["00e57709-e049-44c9-a2c3-7655e19884fb",
+"00e57709-e049-44c9-a2c3-7655e19884fd"]
+                    }
+			},
+			{
+				Id: "adc0e41e-f859-4d16-9a2a-7b92a9f8c3e0",
+				Name: "UI_CHALLENGES_HIPPO_BIG5_EASY_NAME",
+				ImageName:
+					"Images/Challenges/profile_challenges/classics_location_normal.jpg",
+				Description: "UI_CHALLENGES_GENERAL_BIG5_DESC",
+				Rewards: {
+					MasteryXP: 4000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName:
+					"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_CLASSIC",
+				Icon: "profile",
+				LocationId: "LOCATION_HANTU",
+				ParentLocationId: "LOCATION_PARENT_HANTU",
+				Type: "location",
+				DifficultyLevels: [
+					"easy"
+				],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Constants: {
+						RequiredChallenges: [
+							"adc0e41e-f859-4d16-9a2a-7b92a9f8c3d9",
+							"adc0e41e-f859-4d16-9a2a-7b92a9f8c3e1",
+							"adc0e41e-f859-4d16-9a2a-7b92a9f8c3d8",
+							"adc0e41e-f859-4d16-9a2a-7b92a9f8c3d7"
+						]
+					},
+					Context: {
+						CompletedChallenges: []
+					},
+					ContextListeners: {
+						CompletedChallenges: {
+							comparand: "$.RequiredChallenges",
+							type: "challengetree"
+						}
+					},
+					Scope: "hit",
+					States: {
+						Start: {
+							ChallengeCompleted: [
+								{
+									$pushunique: [
+										"CompletedChallenges",
+										"$Value.ChallengeId"
+									]
+								},
+								{
+									Condition: {
+										$all: {
+											"?": {
+												$any: {
+													"?": {
+														$eq: [
+															"$.#",
+															"$.##"
+														]
+													},
+													in: "$.CompletedChallenges"
+												}
+											},
+											in: "$.RequiredChallenges"
+										}
+									},
+									Transition: "Success"
+								}
+							]
+						}
+					}
+				},
+				Tags: [
+					"story",
+					"hard",
+					"difficulty_easy",
+					"classic"
+				],
+                    "InclusionData": {
+                        "ContractIds": ["00e57709-e049-44c9-a2c3-7655e19884fb",
+"00e57709-e049-44c9-a2c3-7655e19884fd"]
+                    }
+			}]
 	}
 ]
 
@@ -1411,14 +2244,15 @@ const contracts = [{
  * @param {Controller} controller
  */
 
-module.exports = function TraditionsOfTheTrade(controller) {
+module.exports = function SandboxHantu(controller) {
     controller.hooks.onUserLogin.tap(
         "Sandbox Hantu Port",
         async (version, userId) => {
            
 
             controller.hooks.getContractManifest.tap("SandboxHantu", (id) => {        
-        if (id === "00e57709-e049-44c9-a2c3-7655e19884fb") {
+        if (id === "00e57709-e049-44c9-a2c3-7655e19884fb",
+"00e57709-e049-44c9-a2c3-7655e19884fd") {
             return {
                 "Data": {
                     "EnableSaving": true,
