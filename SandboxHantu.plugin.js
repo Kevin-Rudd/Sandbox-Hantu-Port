@@ -899,10 +899,79 @@ const hantuChallenges = [
 		OrderIndex: 1,
 		Challenges: [
 		{
-                    "Id": "7c383e7c-07e9-4ffa-a0f2-e54d5885a19b",
+				Id: "adc0e41e-f859-4d16-9a2a-7b92a9f8c3d1",
+				Name: "UI_CHALLENGES_HANTU_AREA_DISCOVERED_NAME",
+				ImageName:
+					"images/hantunight.jpg",
+				Description: "UI_CHALLENGES_HANTU_AREA_DISCOVERED_DESC",
+				Rewards: {
+					MasteryXP: 2000
+				},
+				Drops: [],
+				IsPlayable: true,
+				IsLocked: false,
+				HideProgression: false,
+				CategoryName:
+					"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_EXPLORATION",
+				Icon: "challenge_category_discovery",
+				LocationId: "LOCATION_PARENT_HANTU",
+				ParentLocationId: "LOCATION_PARENT_HANTU",
+				Type: "parentlocation",
+				DifficultyLevels: [],
+				OrderIndex: 10000,
+				XpModifier: {},
+				RuntimeType: "Hit",
+				Definition: {
+					Constants: {
+						Goal: 15
+					},
+					Context: {
+						AreaIDs: []
+					},
+					ContextListeners: {
+						AreaIDs: {
+							type: "challengecounter",
+							count: "($.AreaIDs).Count",
+							total: "$.Goal",
+							text: "UI_CHALLENGES_HANTU_AREA_DISCOVERED_NAME"
+						}
+					},
+					Scope: "profile",
+					States: {
+						Start: {
+							AreaDiscovered: [
+								{
+									Actions: {
+										$pushunique: [
+											"AreaIDs",
+											"$Value.RepositoryId"
+										]
+									}
+								},
+								{
+									Condition: {
+										$eq: [
+											"($.AreaIDs).Count",
+											"$.Goal"
+										]
+									},
+									Transition: "Success"
+								}
+							]
+						}
+					}
+				},
+				Tags: [
+					"story",
+					"easy",
+					"discovery"
+				]
+			},
+            {
+                    "Id": "7c383e7a-07e9-4ffa-a0f2-e54d5885a19b",
                     "Name": "UI_CHALLENGES_MIAMI_MASTER_OF_DISGUISE_NAME",
                     "ImageName": "images/challenges/profile_challenges/generic_location_47_chameleon.jpg",
-                    "Description": "UI_CHALLENGES_TRAPPED_MASTER_OF_DISGUISE_DESC",
+                    "Description": "UI_CHALLENGES_HANTU_MASTER_OF_DISGUISE_DESC",
                     "Rewards": {
                         "MasteryXP": 2000
                     },
@@ -912,7 +981,7 @@ const hantuChallenges = [
                     "HideProgression": false,
                     "CategoryName": "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_EXPLORATION",
                     "Icon": "challenge_category_discovery",
-				    "LocationId": "LOCATION_PARENT_HANTU",
+				    "LocationId": "LOCATION_HANTU",
 				    "ParentLocationId": "LOCATION_PARENT_HANTU",
                     "Type": "location",
                     "DifficultyLevels": [],
@@ -983,75 +1052,7 @@ const hantuChallenges = [
                         }
                     },
                     "Tags": ["story", "medium", "discovery"]
-                },{
-				Id: "adc0e41e-f859-4d16-9a2a-7b92a9f8c3d1",
-				Name: "UI_CHALLENGES_HANTU_AREA_DISCOVERED_NAME",
-				ImageName:
-					"images/hantunight.jpg",
-				Description: "UI_CHALLENGES_HANTU_AREA_DISCOVERED_DESC",
-				Rewards: {
-					MasteryXP: 2000
-				},
-				Drops: [],
-				IsPlayable: true,
-				IsLocked: false,
-				HideProgression: false,
-				CategoryName:
-					"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_EXPLORATION",
-				Icon: "challenge_category_discovery",
-				LocationId: "LOCATION_PARENT_HANTU",
-				ParentLocationId: "LOCATION_PARENT_HANTU",
-				Type: "parentlocation",
-				DifficultyLevels: [],
-				OrderIndex: 10000,
-				XpModifier: {},
-				RuntimeType: "Hit",
-				Definition: {
-					Constants: {
-						Goal: 15
-					},
-					Context: {
-						AreaIDs: []
-					},
-					ContextListeners: {
-						AreaIDs: {
-							type: "challengecounter",
-							count: "($.AreaIDs).Count",
-							total: "$.Goal",
-							text: "UI_CHALLENGES_HANTU_AREA_DISCOVERED_NAME"
-						}
-					},
-					Scope: "profile",
-					States: {
-						Start: {
-							AreaDiscovered: [
-								{
-									Actions: {
-										$pushunique: [
-											"AreaIDs",
-											"$Value.RepositoryId"
-										]
-									}
-								},
-								{
-									Condition: {
-										$eq: [
-											"($.AreaIDs).Count",
-											"$.Goal"
-										]
-									},
-									Transition: "Success"
-								}
-							]
-						}
-					}
-				},
-				Tags: [
-					"story",
-					"easy",
-					"discovery"
-				]
-			}
+                }
 		]
 	},
 	{
