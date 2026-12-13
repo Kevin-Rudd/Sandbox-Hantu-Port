@@ -1,15 +1,69 @@
 {
-    "LOCATION_PARENT_SALTY": {
+    "LOCATION_PARENT_HANTU": {
+        "Id": "LOCATION_PARENT_HANTU",
+        "Guid": "6afc58da-71f4-4963-8e6f-dee48df68e14",
+        "Type": "location",
+        "Subtype": "location",
+        "ImageId": null,
+        "RMTPrice": -1,
+        "GamePrice": -1,
+        "IsPurchasable": false,
+        "IsPublished": true,
+        "IsDroppable": false,
+        "Capabilities": [],
+        "Qualities": {},
         "Properties": {
+            "Icon": "images/locations/LOCATION_SALTY/tile.jpg",
+            "Background": "images/locations/LOCATION_SALTY/background.jpg",
+            "DlcImage": "images/livetile/dlc/Tile_Location_salty.jpg",
+            "DlcName": "GAME_STORE_METADATA_S3_DLC_LOCATION_SALTY_TITLE",
+            "IsLocked": false,
+            "UpcomingContent": false,
             "Order": 160,
-            "HideProgression": false
-        }
-    }, 
-    "LOCATION_SALTY_SEAGULL": {
-        "Properties": {
-            "HideProgression": false
+            "ProgressionKey": "LOCATION_HANTU",
+            "HideProgression": true,
+            "Season": 2,
+            "RequiredResources": [
+                "[assembly:/_pro/scenes/missions/salty/mission_seagull/scene_seagull_sandbox.entity].entitytemplate"
+            ],
+            "Entitlements": [
+                "LOCATION_SALTY"
+            ]
         }
     },
+                "LOCATION_HANTU": {
+        "Id": "LOCATION_HANTU",
+        "Guid": "74f54f43-a003-4884-aacc-7aa9f2024870",
+        "Type": "location",
+        "Subtype": "sublocation",
+        "ImageId": null,
+        "RMTPrice": -1,
+        "GamePrice": -1,
+        "IsPurchasable": false,
+        "IsPublished": true,
+        "IsDroppable": false,
+        "Capabilities": [],
+        "Qualities": {},
+        "Properties": {
+            "ParentLocation": "LOCATION_PARENT_HANTU",
+            "Icon": "images/locations/LOCATION_SALTY/tile.jpg",
+            "Background": "images/locations/LOCATION_SALTY/background.jpg",
+            "DlcImage": "images/livetile/dlc/Tile_Location_salty.jpg",
+            "DlcName": "GAME_STORE_METADATA_S3_DLC_LOCATION_SALTY_TITLE",
+            "IsLocked": false,
+            "UpcomingContent": false,
+            "Order": 160,
+            "ProgressionKey": "LOCATION_SALTY",
+            "HideProgression": false,
+            "Season": 2,
+            "RequiredResources": [
+                "[assembly:/_pro/scenes/missions/salty/mission_seagull/scene_seagull_sandbox.entity].entitytemplate"
+            ],
+            "Entitlements": [
+                "LOCATION_SALTY"
+            ]
+        }
+        },
     "STARTING_LOCATION_SALTY_SEAGULL_FRONT": {
         "Id": "STARTING_LOCATION_SALTY_SEAGULL_FRONT",
         "Guid": "deb39a7a-1ef3-4a47-a29c-06015f67edc6",

@@ -135,7 +135,7 @@ const hantuChallenges = [
                     },
                     "Tags": ["story", "assassination"],
                     "InclusionData": {
-                        "ContractIds": ["00e57709-e049-44c9-a2c3-7655e19884fb",
+                        "ContractIds": ["00e57709-e049-44c9-a2c3-7655e19884fc",
 "00e57709-e049-44c9-a2c3-7655e19884fd"]
                     }
                 },
@@ -264,7 +264,7 @@ const hantuChallenges = [
                     },
                     "Tags": ["story", "assassination"],
                     "InclusionData": {
-                        "ContractIds": ["00e57709-e049-44c9-a2c3-7655e19884fb",
+                        "ContractIds": ["00e57709-e049-44c9-a2c3-7655e19884fc",
 "00e57709-e049-44c9-a2c3-7655e19884fd"]
                     }
                 },
@@ -362,7 +362,7 @@ const hantuChallenges = [
                     },
                     "Tags": ["story", "assassination"],
                     "InclusionData": {
-                        "ContractIds": ["00e57709-e049-44c9-a2c3-7655e19884fb",
+                        "ContractIds": ["00e57709-e049-44c9-a2c3-7655e19884fc",
 "00e57709-e049-44c9-a2c3-7655e19884fd"]
                     }
                 },
@@ -428,7 +428,7 @@ const hantuChallenges = [
                     },
                     "Tags": ["story", "assassination"],
                     "InclusionData": {
-                        "ContractIds": ["00e57709-e049-44c9-a2c3-7655e19884fb",
+                        "ContractIds": ["00e57709-e049-44c9-a2c3-7655e19884fc",
 "00e57709-e049-44c9-a2c3-7655e19884fd"]
                     }
                 },
@@ -1004,7 +1004,7 @@ const hantuChallenges = [
                     },
                     "Tags": ["story", "feats"],
                     "InclusionData": {
-                        "ContractIds": ["00e57709-e049-44c9-a2c3-7655e19884fb",
+                        "ContractIds": ["00e57709-e049-44c9-a2c3-7655e19884fc",
 "00e57709-e049-44c9-a2c3-7655e19884fd"]
                     }
                 },
@@ -1064,7 +1064,7 @@ const hantuChallenges = [
                     },
                     "Tags": ["story", "feats"],
                     "InclusionData": {
-                        "ContractIds": ["00e57709-e049-44c9-a2c3-7655e19884fb",
+                        "ContractIds": ["00e57709-e049-44c9-a2c3-7655e19884fc",
 "00e57709-e049-44c9-a2c3-7655e19884fd"]
                     }
                 },
@@ -1101,7 +1101,7 @@ const hantuChallenges = [
                     },
                     "Tags": ["story", "feats"],
                     "InclusionData": {
-                        "ContractIds": ["00e57709-e049-44c9-a2c3-7655e19884fb",
+                        "ContractIds": ["00e57709-e049-44c9-a2c3-7655e19884fc",
 "00e57709-e049-44c9-a2c3-7655e19884fd"]
                     }
                 },
@@ -1138,7 +1138,7 @@ const hantuChallenges = [
                     },
                     "Tags": ["story", "feats"],
                     "InclusionData": {
-                        "ContractIds": ["00e57709-e049-44c9-a2c3-7655e19884fb",
+                        "ContractIds": ["00e57709-e049-44c9-a2c3-7655e19884fc",
 "00e57709-e049-44c9-a2c3-7655e19884fd"]
                     }
                 },
@@ -1175,7 +1175,7 @@ const hantuChallenges = [
                     },
                     "Tags": ["story", "feats"],
                     "InclusionData": {
-                        "ContractIds": ["00e57709-e049-44c9-a2c3-7655e19884fb",
+                        "ContractIds": ["00e57709-e049-44c9-a2c3-7655e19884fc",
 "00e57709-e049-44c9-a2c3-7655e19884fd"]
                     }
                 }
@@ -1258,7 +1258,7 @@ const hantuChallenges = [
 					"difficulty_easy"
 				],
                     "InclusionData": {
-                        "ContractIds": ["00e57709-e049-44c9-a2c3-7655e19884fb",
+                        "ContractIds": ["00e57709-e049-44c9-a2c3-7655e19884fc",
 "00e57709-e049-44c9-a2c3-7655e19884fd"]
                     }
 			},
@@ -1512,7 +1512,7 @@ const hantuChallenges = [
                         "difficulty_easy"
                     ],
                     "InclusionData": {
-                        "ContractIds": ["00e57709-e049-44c9-a2c3-7655e19884fb",
+                        "ContractIds": ["00e57709-e049-44c9-a2c3-7655e19884fc",
 "00e57709-e049-44c9-a2c3-7655e19884fd"]
                     }
                 },
@@ -1764,7 +1764,7 @@ const hantuChallenges = [
 					"difficulty_easy"
 				],
                     "InclusionData": {
-                        "ContractIds": ["00e57709-e049-44c9-a2c3-7655e19884fb",
+                        "ContractIds": ["00e57709-e049-44c9-a2c3-7655e19884fc",
 "00e57709-e049-44c9-a2c3-7655e19884fd"]
                     }
 			},
@@ -2031,7 +2031,7 @@ const hantuChallenges = [
 					"difficulty_easy"
 				],
                     "InclusionData": {
-                        "ContractIds": ["00e57709-e049-44c9-a2c3-7655e19884fb",
+                        "ContractIds": ["00e57709-e049-44c9-a2c3-7655e19884fc",
 "00e57709-e049-44c9-a2c3-7655e19884fd"]
                     }
 			},
@@ -2118,7 +2118,7 @@ const hantuChallenges = [
 					"classic"
 				],
                     "InclusionData": {
-                        "ContractIds": ["00e57709-e049-44c9-a2c3-7655e19884fb",
+                        "ContractIds": ["00e57709-e049-44c9-a2c3-7655e19884fc",
 "00e57709-e049-44c9-a2c3-7655e19884fd"]
                     }
 			}]
@@ -2251,7 +2251,7 @@ module.exports = function SandboxHantu(controller) {
            
 
             controller.hooks.getContractManifest.tap("SandboxHantu", (id) => {        
-        if (id === "00e57709-e049-44c9-a2c3-7655e19884fb",
+        if (id === "00e57709-e049-44c9-a2c3-7655e19884fc",
 "00e57709-e049-44c9-a2c3-7655e19884fd") {
             return {
                 "Data": {
@@ -2415,7 +2415,7 @@ module.exports = function SandboxHantu(controller) {
                     "CodeName_Hint": "SC_Seagull",
                     "ScenePath": "assembly:/_pro/scenes/missions/salty/mission_seagull/scene_seagull_sandbox.entity",
                     "Description": "UI_CONTRACT_SEAGULL_DESC",
-                    "Id": "00e57709-e049-44c9-a2c3-7655e19884fb",
+                    "Id": "00e57709-e049-44c9-a2c3-7655e19884fc",
                     "CreationTimestamp": "2014-04-04T09:41:25.473Z",
                     "LastUpdate": "2015-05-19T09:56:04.984Z",
                     "Type": "flashback",
