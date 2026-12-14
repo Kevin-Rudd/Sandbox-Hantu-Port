@@ -691,7 +691,9 @@
 			"UI_CHALLENGES_GENERAL_SILENT_ASSASSIN_DESC": "• Complete the mission.\r• Do not eliminate non-targets.\r• No bodies found.\r• Do not get spotted.",
 			"UI_CHALLENGES_GENERAL_47_MASTER_ASSASSIN_DESC": "Complete all the Versatile challenges:</li><li>Piano Man</li><li>Someone Could Hurt Themselves</li><li>Hold My Hair</li><li>Straight Shot</li><li>Tasteless, Traceless</li>",
 			"UI_CHALLENGES_GENERAL_SNIPER_ASSASSIN_DESC": "<li>Complete the mission.</li><li>Assassinate your targets with a sniper rifle.</li><li>Only eliminate the targets.</li><li>Do not get spotted.</li>",
-			"UI_CHALLENGES_GENERAL_BIG5_DESC": "Complete all the Classic challenges for the mission.</li><li>Silent Assassin</li><li>Silent Assassin, Suit Only</li><li>Sniper Assassin</li><li>Suit Only</li>"
+			"UI_CHALLENGES_GENERAL_BIG5_DESC": "Complete all the Classic challenges for the mission.</li><li>Silent Assassin</li><li>Silent Assassin, Suit Only</li><li>Sniper Assassin</li><li>Suit Only</li><li>Master Difficulty</li>",
+			"UI_CHALLENGES_GENERAL_MASTER_DESC": "• Complete the mission.\r• Do it in Master mode.",
+			"UI_CHALLENGES_GENERAL_MASTER_NAME": "Master Difficulty"
 
 	},
 	"french": {
@@ -724,7 +726,9 @@
 			"UI_CHALLENGES_GENERAL_SILENT_ASSASSIN_DESC": "• Complete the mission.\r• Do not eliminate non-targets.\r• No bodies found.\r• Do not get spotted.",
 			"UI_CHALLENGES_GENERAL_47_MASTER_ASSASSIN_DESC": "Complete all the Versatile challenges:</li><li>Piano Man</li><li>Someone Could Hurt Themselves</li><li>Hold My Hair</li><li>Straight Shot</li><li>Tasteless, Traceless</li>",
 			"UI_CHALLENGES_GENERAL_SNIPER_ASSASSIN_DESC": "<li>Complete the mission.</li><li>Assassinate your targets with a sniper rifle.</li><li>Only eliminate the targets.</li><li>Do not get spotted.</li>",
-			"UI_CHALLENGES_GENERAL_BIG5_DESC": "Complete all the Classic challenges for the mission.</li><li>Silent Assassin</li><li>Silent Assassin, Suit Only</li><li>Sniper Assassin</li><li>Suit Only</li>"
+			"UI_CHALLENGES_GENERAL_BIG5_DESC": "Complete all the Classic challenges for the mission.</li><li>Silent Assassin</li><li>Silent Assassin, Suit Only</li><li>Sniper Assassin</li><li>Suit Only</li><li>Master Difficulty</li>",
+			"UI_CHALLENGES_GENERAL_MASTER_DESC": "• Complete the mission.\r• Do it in Master mode.",
+			"UI_CHALLENGES_GENERAL_MASTER_NAME": "Master Difficulty"
 
 	},
 	"italian": {"ui_salty_cargo_name": "Nave da carico",
@@ -756,7 +760,9 @@
 			"UI_CHALLENGES_GENERAL_SILENT_ASSASSIN_DESC": "• Complete the mission.\r• Do not eliminate non-targets.\r• No bodies found.\r• Do not get spotted.",
 			"UI_CHALLENGES_GENERAL_47_MASTER_ASSASSIN_DESC": "Complete all the Versatile challenges:</li><li>Piano Man</li><li>Someone Could Hurt Themselves</li><li>Hold My Hair</li><li>Straight Shot</li><li>Tasteless, Traceless</li>",
 			"UI_CHALLENGES_GENERAL_SNIPER_ASSASSIN_DESC": "<li>Complete the mission.</li><li>Assassinate your targets with a sniper rifle.</li><li>Only eliminate the targets.</li><li>Do not get spotted.</li>",
-			"UI_CHALLENGES_GENERAL_BIG5_DESC": "Complete all the Classic challenges for the mission.</li><li>Silent Assassin</li><li>Silent Assassin, Suit Only</li><li>Sniper Assassin</li><li>Suit Only</li>"
+			"UI_CHALLENGES_GENERAL_BIG5_DESC": "Complete all the Classic challenges for the mission.</li><li>Silent Assassin</li><li>Silent Assassin, Suit Only</li><li>Sniper Assassin</li><li>Suit Only</li><li>Master Difficulty</li>",
+			"UI_CHALLENGES_GENERAL_MASTER_DESC": "• Complete the mission.\r• Do it in Master mode.",
+			"UI_CHALLENGES_GENERAL_MASTER_NAME": "Master Difficulty"
 },
 	"german": {"ui_salty_cargo_name": "Frachtschiff",
 	"ui_salty_cargo_desc": "Es ist Ihnen gelungen, sich an Bord des Frachtschiffs Khandanyang zu schmuggeln",
@@ -787,7 +793,9 @@
 			"UI_CHALLENGES_GENERAL_SILENT_ASSASSIN_DESC": "• Complete the mission.\r• Do not eliminate non-targets.\r• No bodies found.\r• Do not get spotted.",
 			"UI_CHALLENGES_GENERAL_47_MASTER_ASSASSIN_DESC": "Complete all the Versatile challenges:</li><li>Piano Man</li><li>Someone Could Hurt Themselves</li><li>Hold My Hair</li><li>Straight Shot</li><li>Tasteless, Traceless</li>",
 			"UI_CHALLENGES_GENERAL_SNIPER_ASSASSIN_DESC": "<li>Complete the mission.</li><li>Assassinate your targets with a sniper rifle.</li><li>Only eliminate the targets.</li><li>Do not get spotted.</li>",
-			"UI_CHALLENGES_GENERAL_BIG5_DESC": "Complete all the Classic challenges for the mission.</li><li>Silent Assassin</li><li>Silent Assassin, Suit Only</li><li>Sniper Assassin</li><li>Suit Only</li>"
+			"UI_CHALLENGES_GENERAL_BIG5_DESC": "Complete all the Classic challenges for the mission.</li><li>Silent Assassin</li><li>Silent Assassin, Suit Only</li><li>Sniper Assassin</li><li>Suit Only</li><li>Master Difficulty</li>",
+			"UI_CHALLENGES_GENERAL_MASTER_DESC": "• Complete the mission.\r• Do it in Master mode.",
+			"UI_CHALLENGES_GENERAL_MASTER_NAME": "Master Difficulty"
 },
 	"spanish": {"ui_salty_cargo_name": "Barco de carga",
 	"ui_salty_cargo_desc": "Te las has arreglado para pasar de contrabando a bordo del carguero de Khandanyang.",
@@ -818,7 +826,9 @@
 			"UI_CHALLENGES_GENERAL_SILENT_ASSASSIN_DESC": "• Complete the mission.\r• Do not eliminate non-targets.\r• No bodies found.\r• Do not get spotted.",
 			"UI_CHALLENGES_GENERAL_47_MASTER_ASSASSIN_DESC": "Complete all the Versatile challenges:</li><li>Piano Man</li><li>Someone Could Hurt Themselves</li><li>Hold My Hair</li><li>Straight Shot</li><li>Tasteless, Traceless</li>",
 			"UI_CHALLENGES_GENERAL_SNIPER_ASSASSIN_DESC": "<li>Complete the mission.</li><li>Assassinate your targets with a sniper rifle.</li><li>Only eliminate the targets.</li><li>Do not get spotted.</li>",
-			"UI_CHALLENGES_GENERAL_BIG5_DESC": "Complete all the Classic challenges for the mission.</li><li>Silent Assassin</li><li>Silent Assassin, Suit Only</li><li>Sniper Assassin</li><li>Suit Only</li>"
+			"UI_CHALLENGES_GENERAL_BIG5_DESC": "Complete all the Classic challenges for the mission.</li><li>Silent Assassin</li><li>Silent Assassin, Suit Only</li><li>Sniper Assassin</li><li>Suit Only</li><li>Master Difficulty</li>",
+			"UI_CHALLENGES_GENERAL_MASTER_DESC": "• Complete the mission.\r• Do it in Master mode.",
+			"UI_CHALLENGES_GENERAL_MASTER_NAME": "Master Difficulty"
 },
 	"russian": {"ui_salty_cargo_name": "Грузовое судно",
 	"ui_salty_cargo_desc": "Вам удалось пробраться на борт грузового корабля Кханданьянг.",
@@ -849,7 +859,9 @@
 			"UI_CHALLENGES_GENERAL_SILENT_ASSASSIN_DESC": "• Complete the mission.\r• Do not eliminate non-targets.\r• No bodies found.\r• Do not get spotted.",
 			"UI_CHALLENGES_GENERAL_47_MASTER_ASSASSIN_DESC": "Complete all the Versatile challenges:</li><li>Piano Man</li><li>Someone Could Hurt Themselves</li><li>Hold My Hair</li><li>Straight Shot</li><li>Tasteless, Traceless</li>",
 			"UI_CHALLENGES_GENERAL_SNIPER_ASSASSIN_DESC": "<li>Complete the mission.</li><li>Assassinate your targets with a sniper rifle.</li><li>Only eliminate the targets.</li><li>Do not get spotted.</li>",
-			"UI_CHALLENGES_GENERAL_BIG5_DESC": "Complete all the Classic challenges for the mission.</li><li>Silent Assassin</li><li>Silent Assassin, Suit Only</li><li>Sniper Assassin</li><li>Suit Only</li>"
+			"UI_CHALLENGES_GENERAL_BIG5_DESC": "Complete all the Classic challenges for the mission.</li><li>Silent Assassin</li><li>Silent Assassin, Suit Only</li><li>Sniper Assassin</li><li>Suit Only</li><li>Master Difficulty</li>",
+			"UI_CHALLENGES_GENERAL_MASTER_DESC": "• Complete the mission.\r• Do it in Master mode.",
+			"UI_CHALLENGES_GENERAL_MASTER_NAME": "Master Difficulty"
 },
 	"chineseSimplified": {"ui_salty_cargo_name": "货船",
 	"ui_salty_cargo_desc": "你成功偷渡登上了肯达尼昂货船。",
@@ -880,7 +892,9 @@
 			"UI_CHALLENGES_GENERAL_SILENT_ASSASSIN_DESC": "• Complete the mission.\r• Do not eliminate non-targets.\r• No bodies found.\r• Do not get spotted.",
 			"UI_CHALLENGES_GENERAL_47_MASTER_ASSASSIN_DESC": "Complete all the Versatile challenges:</li><li>Piano Man</li><li>Someone Could Hurt Themselves</li><li>Hold My Hair</li><li>Straight Shot</li><li>Tasteless, Traceless</li>",
 			"UI_CHALLENGES_GENERAL_SNIPER_ASSASSIN_DESC": "<li>Complete the mission.</li><li>Assassinate your targets with a sniper rifle.</li><li>Only eliminate the targets.</li><li>Do not get spotted.</li>",
-			"UI_CHALLENGES_GENERAL_BIG5_DESC": "Complete all the Classic challenges for the mission.</li><li>Silent Assassin</li><li>Silent Assassin, Suit Only</li><li>Sniper Assassin</li><li>Suit Only</li>"
+			"UI_CHALLENGES_GENERAL_BIG5_DESC": "Complete all the Classic challenges for the mission.</li><li>Silent Assassin</li><li>Silent Assassin, Suit Only</li><li>Sniper Assassin</li><li>Suit Only</li><li>Master Difficulty</li>",
+			"UI_CHALLENGES_GENERAL_MASTER_DESC": "• Complete the mission.\r• Do it in Master mode.",
+			"UI_CHALLENGES_GENERAL_MASTER_NAME": "Master Difficulty"
 },
 	"chineseTraditional": {"ui_salty_cargo_name": "貨船",
 	"ui_salty_cargo_desc": "你已經成功偷偷登上了 Khandanyang 貨船",
@@ -911,7 +925,9 @@
 			"UI_CHALLENGES_GENERAL_SILENT_ASSASSIN_DESC": "• Complete the mission.\r• Do not eliminate non-targets.\r• No bodies found.\r• Do not get spotted.",
 			"UI_CHALLENGES_GENERAL_47_MASTER_ASSASSIN_DESC": "Complete all the Versatile challenges:</li><li>Piano Man</li><li>Someone Could Hurt Themselves</li><li>Hold My Hair</li><li>Straight Shot</li><li>Tasteless, Traceless</li>",
 			"UI_CHALLENGES_GENERAL_SNIPER_ASSASSIN_DESC": "<li>Complete the mission.</li><li>Assassinate your targets with a sniper rifle.</li><li>Only eliminate the targets.</li><li>Do not get spotted.</li>",
-			"UI_CHALLENGES_GENERAL_BIG5_DESC": "Complete all the Classic challenges for the mission.</li><li>Silent Assassin</li><li>Silent Assassin, Suit Only</li><li>Sniper Assassin</li><li>Suit Only</li>"
+			"UI_CHALLENGES_GENERAL_BIG5_DESC": "Complete all the Classic challenges for the mission.</li><li>Silent Assassin</li><li>Silent Assassin, Suit Only</li><li>Sniper Assassin</li><li>Suit Only</li><li>Master Difficulty</li>",
+			"UI_CHALLENGES_GENERAL_MASTER_DESC": "• Complete the mission.\r• Do it in Master mode.",
+			"UI_CHALLENGES_GENERAL_MASTER_NAME": "Master Difficulty"
 },
 	"japanese": {"ui_salty_cargo_name": "貨物船",
 	"ui_salty_cargo_desc": "あなたはカンダニャン貨物船に密航することに成功しました",
@@ -942,7 +958,9 @@
 			"UI_CHALLENGES_GENERAL_SILENT_ASSASSIN_DESC": "• Complete the mission.\r• Do not eliminate non-targets.\r• No bodies found.\r• Do not get spotted.",
 			"UI_CHALLENGES_GENERAL_47_MASTER_ASSASSIN_DESC": "Complete all the Versatile challenges:</li><li>Piano Man</li><li>Someone Could Hurt Themselves</li><li>Hold My Hair</li><li>Straight Shot</li><li>Tasteless, Traceless</li>",
 			"UI_CHALLENGES_GENERAL_SNIPER_ASSASSIN_DESC": "<li>Complete the mission.</li><li>Assassinate your targets with a sniper rifle.</li><li>Only eliminate the targets.</li><li>Do not get spotted.</li>",
-			"UI_CHALLENGES_GENERAL_BIG5_DESC": "Complete all the Classic challenges for the mission.</li><li>Silent Assassin</li><li>Silent Assassin, Suit Only</li><li>Sniper Assassin</li><li>Suit Only</li>"
+			"UI_CHALLENGES_GENERAL_BIG5_DESC": "Complete all the Classic challenges for the mission.</li><li>Silent Assassin</li><li>Silent Assassin, Suit Only</li><li>Sniper Assassin</li><li>Suit Only</li><li>Master Difficulty</li>",
+			"UI_CHALLENGES_GENERAL_MASTER_DESC": "• Complete the mission.\r• Do it in Master mode.",
+			"UI_CHALLENGES_GENERAL_MASTER_NAME": "Master Difficulty"
 		}
 },
 "localisedLines": {
