@@ -2295,9 +2295,15 @@ const contracts = [{
  */
 
 module.exports = function SandboxHantu(controller) {
+    let pluginLoaded = false;
     controller.hooks.onUserLogin.tap(
         "Sandbox Hantu Port",
         async (version, userId) => {
+            if (pluginLoaded) {
+                return
+            } else {
+                pluginLoaded = true;
+            }
            
 
     controller.configManager.configs.Entrances["assembly:/_pro/scenes/missions/salty/mission_seagull/scene_seagull_sandbox.entity"] = [
