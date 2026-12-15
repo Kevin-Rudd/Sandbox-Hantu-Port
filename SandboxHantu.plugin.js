@@ -552,7 +552,7 @@ const hantuChallenges = [
 				Description:
 					"UI_CHALLENGES_GENERAL_47_MASTER_ASSASSIN_DESC",
 				Rewards: {
-					MasteryXP: 4000
+					MasteryXP: 2000
 				},
 				Drops: [],
 				IsPlayable: true,
@@ -1200,7 +1200,8 @@ const hantuChallenges = [
 		CategoryId: "classic",
 		Description: "",
 		OrderIndex: 4,
-		Challenges: [{
+		Challenges: [
+			{
 				Id: "adc0e41e-f859-4d16-9a2a-7b92a9f8c3d7",
 				Name: "UI_CHALLENGES_HIPPO_SUIT_ONLY_DIFFICULTY_EASY_NAME",
 				ImageName:
