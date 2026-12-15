@@ -106,6 +106,10 @@
 		"comment": "Chongqing Car conversation",
 		"toChunk": 1
 	},{
+		"runtimeID": "00D1E995CCD5C1A1,00944B06269E88B7,00A9AB9AC68D265D,00C4351A05166E00,00032972CFAF8528,00D1A4C085CE7580,0063C80081303900",
+		"comment": "Dugong Boat Exit",
+		"toChunk": 1
+	},{
 		"runtimeID": "00EE7621B1FB82CD",
 		"comment": "pipe_d20_coppergreen_mount_00",
 		"toChunk": 1
