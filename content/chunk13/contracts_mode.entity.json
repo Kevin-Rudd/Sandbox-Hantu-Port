@@ -35,11 +35,17 @@
 				}
 			},
 			"events": {
-				"Started": { "Trigger": ["3b98fd686f33955e"] },
+				"Started": {},
 				"Exit": {
 					"TransmitEvent": [
 						{
 							"ref": "feedf894a4d38d48",
+							"externalScene": "[assembly:/_pro/scenes/missions/salty/mission_seagull/scenario_seagull_sandbox.brick].pc_entitytype"
+						}
+					],
+					"StartExitSequence": [
+						{
+							"ref": "cafe148f7b171cef",
 							"externalScene": "[assembly:/_pro/scenes/missions/salty/mission_seagull/scenario_seagull_sandbox.brick].pc_entitytype"
 						}
 					]
@@ -154,38 +160,6 @@
 							"ref": "feedf894a4d38d48",
 							"externalScene": "[assembly:/_pro/scenes/missions/salty/mission_seagull/scenario_seagull_sandbox.brick].pc_entitytype"
 						}
-					]
-				}
-			}
-		},
-		"abcdda1f7dda1add": {
-			"parent": "fffffffffffffffe",
-			"name": "Trigger stuff upon game start",
-			"factory": "[modules:/zgameeventlistenerentity.class].pc_entitytype",
-			"blueprint": "[modules:/zgameeventlistenerentity.class].pc_entityblueprint",
-			"properties": {
-				"m_eEvent": {
-					"type": "EGameEventType",
-					"value": "GET_GameplayStart"
-				}
-			},
-			"events": {
-				"EventOccurred": { "GetIndex": ["abcda341d5a5d816"] }
-			}
-		},
-		"abcda341d5a5d816": {
-			"parent": "abcdda1f7dda1add",
-			"name": "zmultiparentspatialentity",
-			"factory": "[modules:/zmultiparentspatialentity.class].pc_entitytype",
-			"blueprint": "[modules:/zmultiparentspatialentity.class].pc_entityblueprint",
-			"properties": {
-				"m_aParents": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"3b98fd686f33955e",
-						"fffffffffffffffe",
-						"4bc5435a8cf12c3c",
-						"64c007aaf8738129"
 					]
 				}
 			}
@@ -440,6 +414,15 @@
 			},
 			"fromPin": "ExitSequenceOver",
 			"toEntity": "4bc5435a8cf12c3c",
+			"toPin": "Trigger"
+		},
+		{
+			"fromEntity": {
+				"ref": "cafe148f7b171cef",
+				"externalScene": "[assembly:/_pro/scenes/missions/salty/mission_seagull/scenario_seagull_sandbox.brick].pc_entitytype"
+			},
+			"fromPin": "ExitSequenceOver",
+			"toEntity": "3b98fd686f33955e",
 			"toPin": "Trigger"
 		}
 	],
