@@ -435,7 +435,7 @@
 				},
 				"RepositoryId": {
 					"type": "ZGuid",
-					"value": "ca50b57a-9a88-457f-bb5f-dc2bf5a64ade"
+					"value": "ca50b57a-9a88-457f-bb5f-dc2bf5a64adb"
 				},
 				"m_OutfitRepositoryID": {
 					"type": "ZGuid",

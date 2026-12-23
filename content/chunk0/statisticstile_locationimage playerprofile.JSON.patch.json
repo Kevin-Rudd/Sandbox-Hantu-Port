@@ -1,0 +1,13 @@
+{
+	"patch": [
+  {
+    "op": "add",
+    "path": "/$switch $.Location.Id/30",
+    "value": {
+      "case": "LOCATION_HANTU",
+      "return": "hantuport"
+    }
+  }
+],
+	"id": "[assembly:/_pro/online/default/cloudstorage/resources/menusystem/pages/playerprofile/statisticstile_locationimage.json].pc_json"
+}
