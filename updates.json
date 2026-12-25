@@ -1,5 +1,5 @@
 {
-    "version": "1.2.0",
-    "changelog": "- Map screen overhauled (Actually displays Hantu, not Hawke's Bay)\n- Overhauls Peacock Plugin (Mastery and 23 Challenges now work as originally envisioned)\n- No longer overrides vanilla. Sandbox accessible from Destinations menu only.\n- Crane control buttons can now be pressed instead of shot\n- Boat exit now has a cutscene\n- No longer makes Whittleton’s garage doors grey and shiny",
-    "url": "https://github.com/Kevin-Rudd/Sandbox-Hantu-Port/releases/download/1.2.0/Sandbox.Hantu.Port.1.2.0.zip"
+    "version": "1.2.1",
+    "changelog": "REQUIRES SMF3 AND ACCENT OVERHAUL MOD\n- Re-enables Contract Creation in Peacock, fixes exits in it\n- Fixes Mastery destination icon",
+    "url": "https://github.com/Kevin-Rudd/Sandbox-Hantu-Port/releases/download/1.2.1/Sandbox.Hantu.Port.1.2.1.zip"
 }
